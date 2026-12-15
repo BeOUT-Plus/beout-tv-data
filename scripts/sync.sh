@@ -48,5 +48,7 @@ sync tshi-dev/UrTV       master         master         assets dist photos
 sync tshi-dev/UrTV       data-catalogue data-catalogue .
 sync tshi-dev/UrTV       data-games     data-games     .
 sync tshi-dev/UrTV       data-markets   data-markets   .
+sync tshi-dev/UrTV       data-leagues   data-leagues   .
+sync tshi-dev/UrTV       data-screens   data-screens   .
 sync tshi-dev/urtv-data  data           urtv-data      .
 rm -rf "$WORK"

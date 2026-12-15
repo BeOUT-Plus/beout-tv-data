@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-15T05:45:33Z",
+ "updated": "2026-12-15T09:24:16Z",
  "branch": "data",
  "datasets": {
   "calendar": {
@@ -28880,10 +28880,10 @@
    "v": 1,
    "about": "market prices (every 5 minutes in open hours), daily closes, currencies",
    "cdn": false,
-   "updated": "2026-12-15T03:16:52Z",
-   "sha256": "58cb35bbdf9a7e7b19a0f76c0c14a7adafa32f9b4c44382b17e008063e241cc0",
+   "updated": "2026-12-15T09:24:16Z",
+   "sha256": "39755482a619cacecee051ccf7a2d141c4cc937f621c2ba0a80dccabf753917f",
    "count": 4,
-   "bytes": 193587,
+   "bytes": 191418,
    "files": {
     "daily.json": {
      "sha256": "7ff2d8b09c953d643cf0b22e9ef1a494ab7396134b37f6e8dfa9681cfcd16f88",
@@ -28894,8 +28894,8 @@
      "bytes": 505
     },
     "markets.json": {
-     "sha256": "d3da3f1ed83b32f86e60f958a3d2072d619d9b89eadfe96ef23d66f5aa44ae83",
-     "bytes": 28218
+     "sha256": "b5fb1c5c913c5e15501925fca15bc5791f74717425b80716416d24af4d0c696b",
+     "bytes": 26049
     },
     "report.json": {
      "sha256": "2c462883dfa9c34fb140062de4381bed79a334d35e91193ad15196fb2c1c8a20",

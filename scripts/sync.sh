@@ -8,7 +8,7 @@ WORK="$(mktemp -d)"
 RAW_OLD="https://raw.githubusercontent.com/tshi-dev/UrTV/master/"
 RAW_NEW="https://raw.githubusercontent.com/BeOUT-Plus/beout-tv-data/master/"
 REL_OLD="https://github.com/tshi-dev/UrTV/releases/download/"
-REL_NEW="https://github.com/malekshqerat/beout-plus-releases/releases/download/"
+REL_NEW="https://github.com/BeOUT-Plus/beout-releases/releases/download/"
 changed=0
 
 # sync <source repo> <source branch> <branch here> <paths ('.' = everything)>

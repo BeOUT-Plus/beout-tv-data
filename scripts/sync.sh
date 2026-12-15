@@ -29,7 +29,7 @@ sync() {
     fi
   done
   # addresses inside the data point here, not to the original project
-  grep -rlF -e "$RAW_OLD" -e "$REL_OLD" "$dst" --include='*.json' --exclude-dir=.git 2>/dev/null | while read -r f; do
+  { grep -rlF -e "$RAW_OLD" -e "$REL_OLD" "$dst" --include='*.json' --exclude-dir=.git 2>/dev/null || true; } | while read -r f; do
     sed -i "s#${RAW_OLD}#${RAW_NEW}#g; s#${REL_OLD}#${REL_NEW}#g" "$f"
   done
   git -C "$dst" add -A

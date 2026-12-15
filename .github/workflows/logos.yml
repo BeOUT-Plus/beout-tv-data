@@ -1,0 +1,23 @@
+name: Official channel logos index
+# BeOUT+ Player matches its channels' names against this index (logos/index.json): the open iptv-org database, rebuilt once a week.
+on:
+  schedule:
+    - cron: "41 3 * * 1"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the index from iptv-org/database
+        run: |
+          git clone -q --depth 1 https://github.com/iptv-org/database "$RUNNER_TEMP/db"
+          python3 -I scripts/logos_index.py "$RUNNER_TEMP/db/data" logos/index.json
+      - name: Publish
+        run: |
+          git add logos/index.json
+          if git diff --cached --quiet; then echo "unchanged"; exit 0; fi
+          git -c user.name="BeOUT+ logos" -c user.email="sync@beout.plus" commit -q -m "Official channel logos index (iptv-org/database)"
+          git push -q

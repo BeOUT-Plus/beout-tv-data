@@ -44,7 +44,7 @@ sync() {
   fi
 }
 
-sync tshi-dev/UrTV       master         master         assets dist photos
+sync tshi-dev/UrTV       master         master         assets photos   # dist/ is BeOUT+ TV's own page (built in the private repo), never upstream's
 sync tshi-dev/UrTV       data-catalogue data-catalogue .
 sync tshi-dev/UrTV       data-games     data-games     .
 sync tshi-dev/UrTV       data-markets   data-markets   .

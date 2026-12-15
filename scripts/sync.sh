@@ -32,6 +32,8 @@ sync() {
   { grep -rlF -e "$RAW_OLD" -e "$REL_OLD" "$dst" --include='*.json' --exclude-dir=.git 2>/dev/null || true; } | while read -r f; do
     sed -i "s#${RAW_OLD}#${RAW_NEW}#g; s#${REL_OLD}#${REL_NEW}#g" "$f"
   done
+  # BeOUT+ TV does not offer the original project's diagnostic app: its flag is always off here, whatever upstream says
+  find "$dst" -name doctor.json -not -path '*/.git/*' | while read -r f; do printf '{\n "v": 1,\n "on": false\n}\n' > "$f"; done
   git -C "$dst" add -A
   if ! git -C "$dst" diff --cached --quiet; then
     git -C "$dst" -c user.name="BeOUT+ sync" -c user.email="sync@beout.plus" commit -q -m "Sync from $repo@$from ($(git -C "$up" rev-parse --short HEAD))"

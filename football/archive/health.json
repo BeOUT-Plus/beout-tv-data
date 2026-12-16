@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-16T01:38:01Z",
- "events": 29105,
+ "updated": "2026-12-16T12:54:47Z",
+ "events": 29114,
  "new": 0,
- "updated_events": 1,
+ "updated_events": 3,
  "pruned": 0,
  "leagues": 31,
  "seasons": 110,
- "teams": 829,
- "pairs": 6086,
- "bytes": 17304473,
- "seconds": 0.92,
+ "teams": 831,
+ "pairs": 6092,
+ "bytes": 17314152,
+ "seconds": 0.99,
  "problems": [
   "Dutch Eredivisie (4337): 1 games played 2 to 10 days ago have no result"
  ],
- "last_live": "2026-12-16T01:37:58Z",
- "live_requests": 1,
- "live_games": 1,
+ "last_live": "2026-12-16T12:54:39Z",
+ "live_requests": 3,
+ "live_games": 3,
  "backfill": {
   "games": 12866,
   "names_not_found": 2
@@ -31,8 +31,8 @@
   "4339": {
    "name": "Turkish Super Lig",
    "last_result": "2026-12-14T17:00:00Z",
-   "games_10d": 14,
-   "results_10d": 14,
+   "games_10d": 13,
+   "results_10d": 13,
    "without_result": 0
   },
   "4480": {
@@ -101,8 +101,8 @@
   "5627": {
    "name": "Saudi First Division League",
    "last_result": "2026-12-15T12:30:00Z",
-   "games_10d": 16,
-   "results_10d": 16,
+   "games_10d": 13,
+   "results_10d": 13,
    "without_result": 0
   },
   "4328": {
@@ -122,8 +122,8 @@
   "4332": {
    "name": "Italian Serie A",
    "last_result": "2026-12-14T19:45:00Z",
-   "games_10d": 16,
-   "results_10d": 16,
+   "games_10d": 15,
+   "results_10d": 15,
    "without_result": 0
   },
   "4331": {
@@ -150,8 +150,8 @@
   "4337": {
    "name": "Dutch Eredivisie",
    "last_result": "2026-12-13T19:00:00Z",
-   "games_10d": 12,
-   "results_10d": 11,
+   "games_10d": 11,
+   "results_10d": 10,
    "without_result": 1
   }
  }

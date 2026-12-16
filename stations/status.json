@@ -1,7 +1,7 @@
 {
  "v": 1,
- "checked_ms": 1797384066954,
- "checked": "2026-12-16T01:21:06Z",
+ "checked_ms": 1797437558023,
+ "checked": "2026-12-16T16:12:38Z",
  "dead_after": 3,
  "stations": {
   "إذاعة القرآن الكريم - السعودية": {
@@ -15,27 +15,27 @@
    "mirrors": []
   },
   "الشيخ أبو بكر الشاطري": {
-   "fails": 1,
+   "fails": 0,
    "dead": false,
    "mirrors": []
   },
   "عبدالرحمن السديس": {
-   "fails": 2,
+   "fails": 0,
    "dead": false,
    "mirrors": []
   },
   "سعود الشريم": {
-   "fails": 1,
+   "fails": 0,
    "dead": false,
    "mirrors": []
   },
   "ماهر المعيقلي": {
-   "fails": 1,
+   "fails": 0,
    "dead": false,
    "mirrors": []
   },
   "مشاري العفاسي": {
-   "fails": 1,
+   "fails": 0,
    "dead": false,
    "mirrors": []
   },
@@ -50,12 +50,12 @@
    "mirrors": []
   },
   "عبدالباسط عبدالصمد": {
-   "fails": 2,
+   "fails": 0,
    "dead": false,
    "mirrors": []
   },
   "محمد صديق المنشاوي": {
-   "fails": 2,
+   "fails": 0,
    "dead": false,
    "mirrors": []
   },
@@ -65,7 +65,7 @@
    "mirrors": []
   },
   "الشيخ عبدالله خياط": {
-   "fails": 0,
+   "fails": 1,
    "dead": false,
    "mirrors": []
   }

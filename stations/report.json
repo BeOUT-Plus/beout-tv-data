@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T22:52:49Z",
+ "checked": "2026-12-16T01:21:06Z",
  "rows": [
   {
    "name": "0 Quran Radio, Saudi Arabia",
@@ -20,7 +20,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 53.7,
+    "wall_s": 52.2,
     "err": ""
    },
    "ok": true
@@ -36,7 +36,7 @@
     },
     {
      "status": 200,
-     "url": "http://n0b.radiojar.com/8s5u5tpdtwzuv?rj-ttl=5&rj-tok=AAABonbCztEAArXXpgaaoFh7rg",
+     "url": "http://n06.radiojar.com/8s5u5tpdtwzuv?rj-ttl=5&rj-tok=AAABonxz--YAGi48Pi0tOtnmBw",
      "err": ""
     }
    ],
@@ -49,7 +49,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 55.3,
+    "wall_s": 55.0,
     "err": ""
    },
    "ok": true
@@ -66,17 +66,17 @@
    ],
    "cleartext_blocked": [],
    "probe": {
-    "audio": true,
-    "codec": "mp3",
-    "rate": "44100",
-    "err": ""
+    "audio": false,
+    "codec": null,
+    "rate": null,
+    "err": "https://backup.qurango.net/radio/shaik_abu_bakr_al_shatri: Server returned 5XX Server Error reply"
    },
    "play": {
-    "ok": true,
-    "wall_s": 45.0,
-    "err": ""
+    "ok": false,
+    "wall_s": 0,
+    "err": "no audio stream"
    },
-   "ok": true
+   "ok": false
   },
   {
    "name": "3 Abdulrahman Al-Sudais",
@@ -90,15 +90,15 @@
    ],
    "cleartext_blocked": [],
    "probe": {
-    "audio": true,
-    "codec": "mp3",
-    "rate": "44100",
-    "err": ""
+    "audio": false,
+    "codec": null,
+    "rate": null,
+    "err": "https://backup.qurango.net/radio/abdulrahman_alsudaes: Server returned 5XX Server Error reply"
    },
    "play": {
     "ok": false,
-    "wall_s": 0.4,
-    "err": " opening input: Server returned 5XX Server Error reply\nError opening input file https://backup.qurango.net/radio/abdulrahman_alsudaes.\nError opening input files: Server returned 5XX Server Error reply"
+    "wall_s": 0,
+    "err": "no audio stream"
    },
    "ok": false
   },
@@ -114,72 +114,72 @@
    ],
    "cleartext_blocked": [],
    "probe": {
-    "audio": true,
-    "codec": "mp3",
-    "rate": "44100",
-    "err": ""
+    "audio": false,
+    "codec": null,
+    "rate": null,
+    "err": "https://backup.qurango.net/radio/saud_alshuraim: Server returned 5XX Server Error reply"
    },
    "play": {
-    "ok": true,
-    "wall_s": 45.0,
-    "err": ""
+    "ok": false,
+    "wall_s": 0,
+    "err": "no audio stream"
    },
-   "ok": true
+   "ok": false
   },
   {
    "name": "5 Maher Al-Muaiqly",
    "url": "https://backup.qurango.net/radio/maher",
    "hops": [
     {
-     "status": 200,
+     "status": 500,
      "url": "https://backup.qurango.net/radio/maher",
      "err": ""
     }
    ],
    "cleartext_blocked": [],
    "probe": {
-    "audio": true,
-    "codec": "mp3",
-    "rate": "44100",
-    "err": ""
+    "audio": false,
+    "codec": null,
+    "rate": null,
+    "err": "https://backup.qurango.net/radio/maher: Server returned 5XX Server Error reply"
    },
    "play": {
-    "ok": true,
-    "wall_s": 44.9,
-    "err": ""
+    "ok": false,
+    "wall_s": 0,
+    "err": "no audio stream"
    },
-   "ok": true
+   "ok": false
   },
   {
    "name": "6 Mishary Alafasy",
    "url": "https://backup.qurango.net/radio/mishary_alafasi",
    "hops": [
     {
-     "status": 200,
+     "status": 500,
      "url": "https://backup.qurango.net/radio/mishary_alafasi",
      "err": ""
     }
    ],
    "cleartext_blocked": [],
    "probe": {
-    "audio": true,
-    "codec": "mp3",
-    "rate": "44100",
-    "err": ""
+    "audio": false,
+    "codec": null,
+    "rate": null,
+    "err": "https://backup.qurango.net/radio/mishary_alafasi: Server returned 5XX Server Error reply"
    },
    "play": {
-    "ok": true,
-    "wall_s": 44.8,
-    "err": ""
+    "ok": false,
+    "wall_s": 0,
+    "err": "no audio stream"
    },
-   "ok": true
+   "ok": false
   },
   {
    "name": "7 Saad Al-Ghamdi",
    "url": "https://backup.qurango.net/radio/saad_alghamdi",
    "hops": [
     {
-     "status": 200,
+     "status": 500,
      "url": "https://backup.qurango.net/radio/saad_alghamdi",
      "err": ""
     }
@@ -193,7 +193,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.8,
+    "wall_s": 44.5,
     "err": ""
    },
    "ok": true
@@ -203,31 +203,31 @@
    "url": "https://backup.qurango.net/radio/yasser_aldosari",
    "hops": [
     {
-     "status": 200,
+     "status": 500,
      "url": "https://backup.qurango.net/radio/yasser_aldosari",
      "err": ""
     }
    ],
    "cleartext_blocked": [],
    "probe": {
-    "audio": false,
-    "codec": null,
-    "rate": null,
-    "err": "https://backup.qurango.net/radio/yasser_aldosari: Server returned 5XX Server Error reply"
+    "audio": true,
+    "codec": "mp3",
+    "rate": "44100",
+    "err": ""
    },
    "play": {
-    "ok": false,
-    "wall_s": 0,
-    "err": "no audio stream"
+    "ok": true,
+    "wall_s": 44.7,
+    "err": ""
    },
-   "ok": false
+   "ok": true
   },
   {
    "name": "9 Abdul Basit Abdul Samad",
    "url": "https://backup.qurango.net/radio/abdulbasit_abdulsamad",
    "hops": [
     {
-     "status": 200,
+     "status": 500,
      "url": "https://backup.qurango.net/radio/abdulbasit_abdulsamad",
      "err": ""
     }
@@ -241,7 +241,7 @@
    },
    "play": {
     "ok": false,
-    "wall_s": 0.5,
+    "wall_s": 0.3,
     "err": "opening input: Server returned 5XX Server Error reply\nError opening input file https://backup.qurango.net/radio/abdulbasit_abdulsamad.\nError opening input files: Server returned 5XX Server Error reply"
    },
    "ok": false
@@ -258,15 +258,15 @@
    ],
    "cleartext_blocked": [],
    "probe": {
-    "audio": false,
-    "codec": null,
-    "rate": null,
-    "err": "https://backup.qurango.net/radio/mohammed_siddiq_alminshawi: Server returned 5XX Server Error reply"
+    "audio": true,
+    "codec": "mp3",
+    "rate": "44100",
+    "err": ""
    },
    "play": {
     "ok": false,
-    "wall_s": 0,
-    "err": "no audio stream"
+    "wall_s": 0.3,
+    "err": "ng input: Server returned 5XX Server Error reply\nError opening input file https://backup.qurango.net/radio/mohammed_siddiq_alminshawi.\nError opening input files: Server returned 5XX Server Error reply"
    },
    "ok": false
   },
@@ -275,7 +275,7 @@
    "url": "https://backup.qurango.net/radio/ahmad_alajmy",
    "hops": [
     {
-     "status": 200,
+     "status": 500,
      "url": "https://backup.qurango.net/radio/ahmad_alajmy",
      "err": ""
     }
@@ -313,7 +313,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 53.7,
+    "wall_s": 53.2,
     "err": ""
    },
    "ok": true
@@ -329,7 +329,7 @@
     },
     {
      "status": 200,
-     "url": "http://n05.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABonbKTcAAmX8-al7C4FU50g",
+     "url": "http://n0a.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABonx4cyMAlvf7hbmUNxxk4Q",
      "err": ""
     }
    ],
@@ -342,7 +342,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 55.3,
+    "wall_s": 54.9,
     "err": ""
    },
    "ok": true
@@ -414,7 +414,7 @@
    },
    "play": {
     "ok": false,
-    "wall_s": 1.1,
+    "wall_s": 0.7,
     "err": ""
    },
    "ok": false

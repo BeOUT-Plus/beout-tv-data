@@ -49,7 +49,7 @@
    },
    "2026-2027": {
     "games": 380,
-    "finished": 149,
+    "finished": 150,
     "expected": 380,
     "expected_sure": true,
     "teams": 20,
@@ -59,7 +59,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-14T15:45:02Z"
+    "at": "2026-12-15T20:23:53Z"
    }
   }
  },
@@ -83,7 +83,7 @@
     "clubs_unmatched": [],
     "same": 127,
     "differ": 1,
-    "not_in_wiki": 5,
+    "not_in_wiki": 7,
     "differences": [
      "2026-10-24 Al-Riyadh 2-1 Al-Taawoun (wiki 2-0)"
     ]
@@ -310,7 +310,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-14T15:45:18Z"
+    "at": "2026-12-15T20:24:04Z"
    }
   }
  },
@@ -364,7 +364,7 @@
    },
    "2026-2027": {
     "games": 380,
-    "finished": 148,
+    "finished": 150,
     "expected": 380,
     "expected_sure": true,
     "teams": 20,
@@ -374,7 +374,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-14T15:45:10Z"
+    "at": "2026-12-15T20:23:59Z"
    }
   }
  },
@@ -438,7 +438,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-14T15:45:30Z"
+    "at": "2026-12-15T20:24:09Z"
    }
   }
  },
@@ -492,7 +492,7 @@
    },
    "2026-2027": {
     "games": 380,
-    "finished": 161,
+    "finished": 162,
     "expected": 380,
     "expected_sure": true,
     "teams": 20,
@@ -502,7 +502,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-14T15:45:08Z"
+    "at": "2026-12-15T20:23:49Z"
    }
   }
  },
@@ -566,7 +566,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-14T15:45:33Z"
+    "at": "2026-12-15T20:24:19Z"
    }
   }
  },
@@ -620,7 +620,7 @@
    },
    "2026-2027": {
     "games": 306,
-    "finished": 134,
+    "finished": 135,
     "expected": 306,
     "expected_sure": true,
     "teams": 18,
@@ -630,7 +630,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-14T15:43:45Z"
+    "at": "2026-12-15T20:22:41Z"
    }
   }
  },
@@ -684,7 +684,7 @@
    },
    "2026-2027": {
     "games": 306,
-    "finished": 124,
+    "finished": 125,
     "expected": 306,
     "expected_sure": true,
     "teams": 18,
@@ -694,7 +694,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-14T15:45:34Z"
+    "at": "2026-12-15T20:24:19Z"
    }
   }
  },
@@ -747,18 +747,18 @@
     "asked": "no (complete before)"
    },
    "2026-2027": {
-    "games": 9,
+    "games": 10,
     "finished": 9,
     "expected": null,
     "expected_sure": false,
     "teams": 11,
     "how": {
-     "season": 9,
+     "season": 10,
      "rounds": 0
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-14T15:44:46Z"
+    "at": "2026-12-15T20:23:32Z"
    }
   }
  },
@@ -822,7 +822,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-14T15:43:46Z"
+    "at": "2026-12-15T20:22:41Z"
    }
   }
  },
@@ -886,7 +886,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-14T15:44:38Z"
+    "at": "2026-12-15T20:23:37Z"
    }
   }
  },
@@ -950,7 +950,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-14T15:44:18Z"
+    "at": "2026-12-15T20:23:16Z"
    }
   }
  },
@@ -1004,7 +1004,7 @@
    },
    "2026-2027": {
     "games": 306,
-    "finished": 133,
+    "finished": 135,
     "expected": 306,
     "expected_sure": true,
     "teams": 18,
@@ -1014,7 +1014,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-14T15:43:47Z"
+    "at": "2026-12-15T20:22:42Z"
    }
   }
  },
@@ -1078,7 +1078,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-14T15:44:32Z"
+    "at": "2026-12-15T20:23:17Z"
    }
   }
  },
@@ -1142,7 +1142,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-14T15:44:03Z"
+    "at": "2026-12-15T20:22:57Z"
    }
   }
  },
@@ -1196,7 +1196,7 @@
    },
    "2026-2027": {
     "games": 190,
-    "finished": 100,
+    "finished": 107,
     "expected": null,
     "expected_sure": false,
     "teams": 20,
@@ -1206,7 +1206,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-14T15:44:09Z"
+    "at": "2026-12-15T20:22:55Z"
    }
   }
  },
@@ -1270,7 +1270,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-14T15:44:29Z"
+    "at": "2026-12-15T20:23:13Z"
    }
   }
  },
@@ -1302,7 +1302,7 @@
    },
    "2026-2027": {
     "games": 171,
-    "finished": 127,
+    "finished": 129,
     "expected": 306,
     "expected_sure": false,
     "teams": 18,
@@ -1312,7 +1312,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-14T15:44:49Z"
+    "at": "2026-12-15T20:23:34Z"
    }
   }
  },
@@ -1343,7 +1343,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-14T15:44:12Z"
+    "at": "2026-12-15T20:22:57Z"
    }
   }
  },

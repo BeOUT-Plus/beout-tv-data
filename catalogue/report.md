@@ -1,8 +1,8 @@
-# League catalogue, 2026-12-09T20:00:32Z
+# League catalogue, 2026-12-16T16:45:27Z
 
-- 851 competitions (141 hand-named in Arabic)
-- this run: 1469 ids asked, ended by time; next from id 5789; highest league id 5989
-- requests 1608, 429s 139, errors 0
+- 858 competitions (141 hand-named in Arabic)
+- this run: 611 ids asked, ended by round; next from id 4320; highest league id 5999
+- requests 705, 429s 94, errors 0
 
 Hand names that matched nothing (fix the key in AR):
 

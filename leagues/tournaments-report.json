@@ -12,8 +12,7 @@
   },
   "UEFA Conference League": {
    "asked": 3,
-   "games": 0,
-   "kept": 0
+   "games": 3
   },
   "UEFA Nations League": {
    "asked": 3,
@@ -72,7 +71,7 @@
   },
   "Copa del Rey": {
    "asked": 3,
-   "games": 3
+   "games": 9
   },
   "FA Cup": {
    "asked": 3,
@@ -81,7 +80,7 @@
   },
   "Coppa Italia": {
    "asked": 3,
-   "games": 1
+   "games": 2
   },
   "DFB-Pokal": {
    "asked": 3,
@@ -124,6 +123,6 @@
    "kept": 0
   }
  },
- "requests": 77,
+ "requests": 82,
  "problems": []
 }

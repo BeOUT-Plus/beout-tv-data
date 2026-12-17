@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-17T17:33:27Z",
+ "updated": "2026-12-17T21:42:03Z",
  "events": 29123,
  "new": 0,
- "updated_events": 0,
+ "updated_events": 6,
  "pruned": 0,
  "leagues": 31,
  "seasons": 110,
  "teams": 832,
  "pairs": 6099,
- "bytes": 17322893,
- "seconds": 0.9,
+ "bytes": 17320562,
+ "seconds": 1.62,
  "problems": [],
- "last_live": "2026-12-17T15:19:22Z",
- "live_requests": 1,
+ "last_live": "2026-12-17T19:54:36Z",
+ "live_requests": 2,
  "backfill": {
   "games": 12866,
   "names_not_found": 2
@@ -21,7 +21,7 @@
   "4668": {
    "name": "Saudi Pro League",
    "last_result": "2026-12-16T16:00:00Z",
-   "games_10d": 14,
+   "games_10d": 16,
    "results_10d": 14,
    "without_result": 0
   },
@@ -42,8 +42,8 @@
   "4719": {
    "name": "AFC Champions League Elite",
    "last_result": "2026-12-08T18:15:00Z",
-   "games_10d": 5,
-   "results_10d": 5,
+   "games_10d": 2,
+   "results_10d": 2,
    "without_result": 0
   },
   "4829": {
@@ -112,15 +112,15 @@
   "4335": {
    "name": "Spanish La Liga",
    "last_result": "2026-12-14T20:00:00Z",
-   "games_10d": 12,
-   "results_10d": 12,
+   "games_10d": 11,
+   "results_10d": 11,
    "without_result": 0
   },
   "4332": {
    "name": "Italian Serie A",
    "last_result": "2026-12-14T19:45:00Z",
-   "games_10d": 11,
-   "results_10d": 11,
+   "games_10d": 10,
+   "results_10d": 10,
    "without_result": 0
   },
   "4331": {
@@ -140,8 +140,8 @@
   "4344": {
    "name": "Portuguese Primeira Liga",
    "last_result": "2026-12-14T20:15:00Z",
-   "games_10d": 10,
-   "results_10d": 10,
+   "games_10d": 9,
+   "results_10d": 9,
    "without_result": 0
   },
   "4337": {

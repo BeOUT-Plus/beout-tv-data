@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T16:12:38Z",
+ "checked": "2026-12-17T11:55:40Z",
  "rows": [
   {
    "name": "0 Quran Radio, Saudi Arabia",
@@ -20,7 +20,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 55.2,
+    "wall_s": 52.8,
     "err": ""
    },
    "ok": true
@@ -36,7 +36,7 @@
     },
     {
      "status": 200,
-     "url": "http://n11.radiojar.com/8s5u5tpdtwzuv?rj-ttl=5&rj-tok=AAABon-e1nwAGrjlnMVSqJAiQA",
+     "url": "http://n0b.radiojar.com/8s5u5tpdtwzuv?rj-ttl=5&rj-tok=AAABooPZNb8AAENewO1DHqIFsA",
      "err": ""
     }
    ],
@@ -49,7 +49,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 55.6,
+    "wall_s": 55.0,
     "err": ""
    },
    "ok": true
@@ -73,7 +73,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 45.0,
+    "wall_s": 44.7,
     "err": ""
    },
    "ok": true
@@ -97,7 +97,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.9,
+    "wall_s": 44.7,
     "err": ""
    },
    "ok": true
@@ -121,7 +121,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 45.1,
+    "wall_s": 44.5,
     "err": ""
    },
    "ok": true
@@ -145,7 +145,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.7,
+    "wall_s": 44.5,
     "err": ""
    },
    "ok": true
@@ -169,7 +169,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 45.0,
+    "wall_s": 44.9,
     "err": ""
    },
    "ok": true
@@ -193,7 +193,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.9,
+    "wall_s": 44.5,
     "err": ""
    },
    "ok": true
@@ -217,7 +217,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.7,
+    "wall_s": 44.8,
     "err": ""
    },
    "ok": true
@@ -241,7 +241,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 45.1,
+    "wall_s": 45.0,
     "err": ""
    },
    "ok": true
@@ -265,7 +265,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 45.0,
+    "wall_s": 44.5,
     "err": ""
    },
    "ok": true
@@ -289,7 +289,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.9,
+    "wall_s": 45.1,
     "err": ""
    },
    "ok": true
@@ -299,37 +299,8 @@
    "url": "https://serverkw.quran-uni.com:8152/",
    "hops": [
     {
-     "status": null,
-     "url": "https://serverkw.quran-uni.com:8152/",
-     "err": "curl: (28) Connection timed out after 10002 milliseconds"
-    }
-   ],
-   "cleartext_blocked": [],
-   "probe": {
-    "audio": false,
-    "codec": null,
-    "rate": null,
-    "err": "[tcp @ 0x55a5614b4900] Connection to tcp://serverkw.quran-uni.com:8152 failed: Connection timed out\nhttps://serverkw.quran-uni.com:8152/: Connection timed out"
-   },
-   "play": {
-    "ok": false,
-    "wall_s": 0,
-    "err": "no audio stream"
-   },
-   "ok": false
-  },
-  {
-   "name": "candidate",
-   "url": "https://stream.radiojar.com/0tpy1h0kxtzuv",
-   "hops": [
-    {
-     "status": 302,
-     "url": "https://stream.radiojar.com/0tpy1h0kxtzuv",
-     "err": ""
-    },
-    {
      "status": 200,
-     "url": "http://n0b.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABon-omyAArxHCc53ZJpKmrw",
+     "url": "https://serverkw.quran-uni.com:8152/",
      "err": ""
     }
    ],
@@ -342,7 +313,36 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 55.9,
+    "wall_s": 53.5,
+    "err": ""
+   },
+   "ok": true
+  },
+  {
+   "name": "candidate",
+   "url": "https://stream.radiojar.com/0tpy1h0kxtzuv",
+   "hops": [
+    {
+     "status": 302,
+     "url": "https://stream.radiojar.com/0tpy1h0kxtzuv",
+     "err": ""
+    },
+    {
+     "status": 200,
+     "url": "http://n0a.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABooPjp5cA3mkJe3Kg8Y8FTQ",
+     "err": ""
+    }
+   ],
+   "cleartext_blocked": [],
+   "probe": {
+    "audio": true,
+    "codec": "mp3",
+    "rate": "44100",
+    "err": ""
+   },
+   "play": {
+    "ok": true,
+    "wall_s": 54.9,
     "err": ""
    },
    "ok": true
@@ -366,7 +366,7 @@
    },
    "play": {
     "ok": false,
-    "wall_s": 0.4,
+    "wall_s": 0.2,
     "err": ""
    },
    "ok": false
@@ -390,7 +390,7 @@
    },
    "play": {
     "ok": false,
-    "wall_s": 0.2,
+    "wall_s": 0.3,
     "err": ""
    },
    "ok": false
@@ -414,7 +414,7 @@
    },
    "play": {
     "ok": false,
-    "wall_s": 1.4,
+    "wall_s": 1.9,
     "err": ""
    },
    "ok": false

@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-16T22:27:00Z",
- "events": 29114,
+ "updated": "2026-12-17T09:03:40Z",
+ "events": 29123,
  "new": 0,
- "updated_events": 14,
+ "updated_events": 1,
  "pruned": 0,
  "leagues": 31,
  "seasons": 110,
- "teams": 831,
- "pairs": 6095,
- "bytes": 17316043,
- "seconds": 0.88,
+ "teams": 832,
+ "pairs": 6099,
+ "bytes": 17323206,
+ "seconds": 1.85,
  "problems": [],
- "last_live": "2026-12-16T21:38:36Z",
- "live_requests": 1,
+ "last_live": "2026-12-17T01:56:18Z",
+ "live_requests": 3,
  "backfill": {
   "games": 12866,
   "names_not_found": 2
@@ -91,15 +91,15 @@
   "4346": {
    "name": "American Major League Soccer",
    "last_result": "2026-12-13T02:00:00Z",
-   "games_10d": 3,
-   "results_10d": 3,
+   "games_10d": 2,
+   "results_10d": 2,
    "without_result": 0
   },
   "5627": {
    "name": "Saudi First Division League",
    "last_result": "2026-12-16T15:15:00Z",
    "games_10d": 17,
-   "results_10d": 16,
+   "results_10d": 17,
    "without_result": 0
   },
   "4328": {

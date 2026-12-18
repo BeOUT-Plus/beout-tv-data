@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-18T09:02:12Z",
+ "updated": "2026-12-18T17:09:49Z",
  "events": 29130,
  "new": 0,
- "updated_events": 0,
+ "updated_events": 3,
  "pruned": 0,
  "leagues": 31,
  "seasons": 110,
  "teams": 836,
- "pairs": 6107,
- "bytes": 17330486,
- "seconds": 1.68,
+ "pairs": 6108,
+ "bytes": 17330745,
+ "seconds": 1.29,
  "problems": [],
- "last_live": "2026-12-18T02:40:48Z",
- "live_requests": 4,
+ "last_live": "2026-12-18T15:41:38Z",
+ "live_requests": 2,
  "backfill": {
   "games": 12866,
   "names_not_found": 2
@@ -20,9 +20,9 @@
  "followed": {
   "4668": {
    "name": "Saudi Pro League",
-   "last_result": "2026-12-17T16:00:00Z",
-   "games_10d": 16,
-   "results_10d": 15,
+   "last_result": "2026-12-18T13:00:00Z",
+   "games_10d": 17,
+   "results_10d": 16,
    "without_result": 0
   },
   "4339": {
@@ -42,15 +42,15 @@
   "4719": {
    "name": "AFC Champions League Elite",
    "last_result": "2026-12-08T18:15:00Z",
-   "games_10d": 2,
-   "results_10d": 2,
+   "games_10d": 1,
+   "results_10d": 1,
    "without_result": 0
   },
   "4829": {
    "name": "Egyptian Premier League",
    "last_result": "2026-12-16T18:00:00Z",
-   "games_10d": 20,
-   "results_10d": 20,
+   "games_10d": 18,
+   "results_10d": 18,
    "without_result": 0
   },
   "5649": {
@@ -98,8 +98,8 @@
   "5627": {
    "name": "Saudi First Division League",
    "last_result": "2026-12-16T15:15:00Z",
-   "games_10d": 15,
-   "results_10d": 15,
+   "games_10d": 12,
+   "results_10d": 12,
    "without_result": 0
   },
   "4328": {

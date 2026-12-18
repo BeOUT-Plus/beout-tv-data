@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-18T11:34:12Z",
+ "updated": "2026-12-18T19:47:01Z",
  "branch": "data",
  "datasets": {
   "calendar": {
@@ -37,10 +37,10 @@
    "v": 1,
    "about": "the match archive: results, live window, teams, head-to-head, seasons' store",
    "cdn": false,
-   "updated": "2026-12-18T09:02:55Z",
-   "sha256": "2aa7a167a7c22ebddaa6fb9177006dac6470814f3fd47248d91755af8ac9500d",
-   "count": 7200,
-   "bytes": 17387525,
+   "updated": "2026-12-18T17:10:32Z",
+   "sha256": "f00cd1d75564f42d99e0f314f32c3b7cc0a22d185e80408ce69daf44da25d551",
+   "count": 7201,
+   "bytes": 17387784,
    "files": {
     "backfill.json": {
      "sha256": "a7dfec23aa70e7f9cd0f9dc6ceefb4776b082fa3d8543e72e8871b065643b728",
@@ -21358,6 +21358,10 @@
      "sha256": "d34fe2794c94d49b6cb421f15be96510794d5c5480ef74c5ea0fb974ab99223d",
      "bytes": 431
     },
+    "h2h/139080-152917.json": {
+     "sha256": "5b9511b38f909dc5bdba7131b1ee4aa623b47169c853568e78a3c48671c0919f",
+     "bytes": 248
+    },
     "h2h/139094-139741.json": {
      "sha256": "e0717532525fa5ae92849a61f72d7f3b030a13028929881a985217dfa3e99613",
      "bytes": 250
@@ -24475,7 +24479,7 @@
      "bytes": 266
     },
     "health.json": {
-     "sha256": "b9f58c75ab16920c9bd501441deb2999fa6774559206f0e29222ffc685ffe80f",
+     "sha256": "174670a103b56483f5f18d0f8bc2e9c7f604cb11be421714e0227f730665e858",
      "bytes": 3347
     },
     "history-report.json": {
@@ -24579,8 +24583,8 @@
      "bytes": 5187
     },
     "results/4668.json": {
-     "sha256": "a4afe5a4a3627345586d4f46c7f8e72ddb913bc6648067bde838b8f420ad2e15",
-     "bytes": 5164
+     "sha256": "2b43c95cec5712da119d30c7bd08f0de1b26fcf8bc7184137851f8643699fbd2",
+     "bytes": 5166
     },
     "results/4678.json": {
      "sha256": "e794633df6b090de27985e40ee3aa4332f0b196081a6bbfdf3c19a4c8b64a0d6",
@@ -24871,8 +24875,8 @@
      "bytes": 5694
     },
     "sports/4484.json": {
-     "sha256": "11c0898c4e51327c9b0b2eeee1c9d2c1187c3640446e754be72a4d1c44b42165",
-     "bytes": 4808
+     "sha256": "5459d54cfb6bad09cc3b68c81709ece4c17130a4b007f9f960dce4e7ca9e8049",
+     "bytes": 4804
     },
     "sports/4485.json": {
      "sha256": "3ad4795414f08ecbfb6c70ece6043c136e53cb8d42db56d0ddaa6062c8825614",
@@ -24927,8 +24931,8 @@
      "bytes": 22058
     },
     "sports/4668.json": {
-     "sha256": "117dde4c72665d48cd3f5b4392910b2d31bd4d259e6c60cd94da094c130fe478",
-     "bytes": 5130
+     "sha256": "24be2f007daad9e521e5f008bb7703e1a2746bd858585e18be750be9599e680c",
+     "bytes": 4675
     },
     "sports/4668/2022-2023.json": {
      "sha256": "f45f747157d5925426a5a08cf62dbf58c9a2a0b7b226447cd97e786d6bef4167",
@@ -24947,8 +24951,8 @@
      "bytes": 49054
     },
     "sports/4678.json": {
-     "sha256": "b91ae902917c43abad07f584fbd8a105ca98b076d8cc632ca93ac45c78b0d9f2",
-     "bytes": 3985
+     "sha256": "473b625714dbfd37ae53198b2bc7403b9d3945e29640bac9c3b5e3b16b1aece7",
+     "bytes": 4305
     },
     "sports/4678/2022-2023.json": {
      "sha256": "57190446b9582eb1a5cbe3cd80aff49b730e2510cbe765587edf4d998ee7d826",
@@ -24987,12 +24991,12 @@
      "bytes": 32974
     },
     "sports/4720.json": {
-     "sha256": "fd4a03066ed9073d52400ceb48db7bb8c6c13da284f4b528dc1f4dd6b727103a",
-     "bytes": 4631
+     "sha256": "346e928c1bbe49b47b802d1004a5aae58723321c60263039aab1cb4a9f930185",
+     "bytes": 4629
     },
     "sports/4829.json": {
-     "sha256": "3c8b49157ecd72961a5237cc5edf219c42f4741b412b51bb5f7b4a18abb3a683",
-     "bytes": 5967
+     "sha256": "eb60c07aa10b0fc4cdc54ded2ed2ceab0cbf1a0d79843d6d3ef594e60e8c9cb1",
+     "bytes": 5800
     },
     "sports/4829/2022-2023.json": {
      "sha256": "afbfbaed8bd58435c195f68e37ee71e827a07e863070a39c4a9d25dc786116da",
@@ -25011,8 +25015,8 @@
      "bytes": 53594
     },
     "sports/5056.json": {
-     "sha256": "c5b098601064106eb5cbf8536b90e6ec34fd96471ca210d9d2d381610280e3d1",
-     "bytes": 3457
+     "sha256": "50e7f9fd735c8fa218eefc24a0f83b1455a6f00faef1f94ccdfb4721a9d704a5",
+     "bytes": 4997
     },
     "sports/5056/2022-2023.json": {
      "sha256": "eec928314fe0dde3333ab5e43b514b09d98e162ab468dfeedf6db4bfca135e58",
@@ -25039,8 +25043,8 @@
      "bytes": 5366
     },
     "sports/5627.json": {
-     "sha256": "d8a04d2ab92c77d8f7d4078190cff53e042dac5aceb28c5ac689b826c27085b1",
-     "bytes": 5462
+     "sha256": "a57dd384eeb101ff2acc5f661b37fb2fb0e43cb63ab3bdb0726cb3093c203032",
+     "bytes": 4706
     },
     "sports/5627/2024-2025.json": {
      "sha256": "cba531429d078c32aec4d7e79ed0c0f2497927a2dbf1b2d6e94a2fb027538407",
@@ -25311,8 +25315,8 @@
      "bytes": 5584
     },
     "store/4484/2026-2027.json": {
-     "sha256": "4ea3192165613caa8b4b3103e04f2ba600da9f8c9329ba28801237e1e7db32a6",
-     "bytes": 5982
+     "sha256": "fce0b3f38cf5bbbb24a1ae087fe5d13b7eaff11c04a9620804b54d9be73a5904",
+     "bytes": 5978
     },
     "store/4485/2026-2027.json": {
      "sha256": "4296e7bcc72ae55eabfcc620915a3fdb287d501809870465adac2a380e8ff829",
@@ -25383,8 +25387,8 @@
      "bytes": 66374
     },
     "store/4668/2026-2027.json": {
-     "sha256": "8d32ae76c9e2b7f8dfeab798a6be5ed5a5a4cf8063912cc1a001c49c12d188ce",
-     "bytes": 66477
+     "sha256": "0fc918719daffc8b4aa1bbd348bb89ceed4da73bbcd89ebfb7b4d52b3bb9e9dc",
+     "bytes": 66473
     },
     "store/4678/2022-2023.json": {
      "sha256": "75f3a03d21c159652eb6d3ea6296dab97bf5f12c7d70bd5f0d9ebdaac178140e",
@@ -25427,8 +25431,8 @@
      "bytes": 29477
     },
     "store/4720/2026-2027.json": {
-     "sha256": "bb55b4d70ad734486cca199d9cd6ceeccf8f5fbd9ad3ce9f3a3dafc43d84a105",
-     "bytes": 4095
+     "sha256": "9427a53d76a11e4432007fcf81d814a9089343e750efe25bddb1b0189448d8e4",
+     "bytes": 4093
     },
     "store/4829/2022-2023.json": {
      "sha256": "f290a723f8f1bfd6b08adbd8d96cc1c0bf8ffa9ffcefc7a5cbccff8d4eaf5ed6",
@@ -25731,8 +25735,8 @@
      "bytes": 1617
     },
     "teams/133703.json": {
-     "sha256": "ca69bf6507f6ac970ace58a2310d8d975fa86c9b28fb794c4df2d9316c35eecc",
-     "bytes": 2387
+     "sha256": "bf1155c4ecdcc381c626580680a5219eb91e06fdc7018e2ed5d45df8f8f6f122",
+     "bytes": 2391
     },
     "teams/133704.json": {
      "sha256": "de6c1aa0ce85c318d9abef58c66d01b563de56c9bc05b9000c0756e0e2151d83",
@@ -25755,8 +25759,8 @@
      "bytes": 2393
     },
     "teams/133712.json": {
-     "sha256": "a6302a20f3580fa09b2314076529fa66f36ed61c37481af1ac73c273bd0a1a2e",
-     "bytes": 2382
+     "sha256": "f2c27b3a895291fe402c315bce43f71f92bc3690a37e221255cfc761519d0dc7",
+     "bytes": 2379
     },
     "teams/133713.json": {
      "sha256": "a3865de527f9cf40d1dcfc61dd8011132ff17a56596ac9edf452858f0f76feed",
@@ -26171,8 +26175,8 @@
      "bytes": 247
     },
     "teams/133934.json": {
-     "sha256": "783778845450fe3537c1ab99a8a471d27836f3a6a9a9cf92c0612e80cab3985b",
-     "bytes": 1768
+     "sha256": "b81ad9d10ab0e19845f1b76c72cc96573055abbc3c0335a8ee9fb2d6d40068f0",
+     "bytes": 1618
     },
     "teams/133935.json": {
      "sha256": "8f46195f9cfe3167cbe31aa01dc2451dad8846ceb62414b8ecb38f5f11e26342",
@@ -27219,8 +27223,8 @@
      "bytes": 2408
     },
     "teams/136012.json": {
-     "sha256": "a46c4056581295b9a5ce191cee43799ef085b888b84637fda6e20c6c4d482ddd",
-     "bytes": 2417
+     "sha256": "e6306970601976f1bb1fe0658b7124b4e3f83b5c4c4c75c32ec85f45b2834a3f",
+     "bytes": 2415
     },
     "teams/136013.json": {
      "sha256": "da991a2706f616e2008468875dbafc03258c8fc6ce87d540a12beaea6831d9c3",
@@ -27255,8 +27259,8 @@
      "bytes": 2412
     },
     "teams/136021.json": {
-     "sha256": "d5ea9de56b51207d669a521f4492ab648f1dcf06b5070d72d3aeb37356de7d2b",
-     "bytes": 2413
+     "sha256": "106807c442780b09034fddb706b79cc104fd5d0ef3db7dbc24e54966dfeda584",
+     "bytes": 2412
     },
     "teams/136022.json": {
      "sha256": "315c2890842e23b548dddf6602b22087bb7063eddbd5139a77fc4ff0f8c77172",
@@ -27839,8 +27843,8 @@
      "bytes": 1650
     },
     "teams/138067.json": {
-     "sha256": "943540bb4a8fd58d187d911d43a59a8a7924fa52b00102969f7b7548d629a659",
-     "bytes": 256
+     "sha256": "eb0fd4e0995c6d685cef53f296c3f9e75b004042a257da339742cb24d5a93afe",
+     "bytes": 96
     },
     "teams/138072.json": {
      "sha256": "6aa8d5d1d4ffea5677029dffbf1d0881d8242d2610231d957199e1b451da711e",
@@ -28087,12 +28091,12 @@
      "bytes": 1940
     },
     "teams/139080.json": {
-     "sha256": "7c4c5eb045818ef778e348b0a4d885a8460a00a915fed1e2d0aa7c22a859ea4e",
-     "bytes": 2416
+     "sha256": "015c6b679653fcfd3fbf44beb01d91804334065c0b822e10ce5e1504ddcb6a23",
+     "bytes": 2417
     },
     "teams/139094.json": {
-     "sha256": "501abf248323575a83f96506454c35082640f467782aea57a20e1cb48b8090c2",
-     "bytes": 564
+     "sha256": "59459fe3a125ff04d883dd1ecd69a16b6c18872e2e264e6cc9bd56de5562eb69",
+     "bytes": 411
     },
     "teams/139099.json": {
      "sha256": "1155049508b83b4301e2bfaefb2fae4ea3a699a6c7d04490a367b8513ce87525",
@@ -28239,8 +28243,8 @@
      "bytes": 2468
     },
     "teams/139838.json": {
-     "sha256": "fffc9967d2a2f76523e5e0aec361192d2c473190f725a0a03c859d3b3cb6a30f",
-     "bytes": 2450
+     "sha256": "002934f0dd1c795dca40258a4364fb8cc67f7a8e999e6cf2ef718265a4fa76ba",
+     "bytes": 2455
     },
     "teams/139839.json": {
      "sha256": "fba77643cec331dc6d980a830aea4f7fcc58a9d554ff7241aa6a60226f6c3b7a",
@@ -28747,8 +28751,8 @@
      "bytes": 415
     },
     "teams/152917.json": {
-     "sha256": "a8f4b6830f9aa8457d24a532ffd6c69d260e4605f3f6bd24d93975abf960a8eb",
-     "bytes": 2411
+     "sha256": "43766993ba523de28bc22ee65c24905fbe6638a2db8e8f561cfd22606bd84257",
+     "bytes": 2413
     },
     "teams/152918.json": {
      "sha256": "b7cc6e20ea979e8c7d0bd29d099d80c443b49d90ebac509f706bde217119cdd2",
@@ -28871,97 +28875,97 @@
    "v": 1,
    "about": "each league's games of the coming week and the last day's results; the big tournaments' 36 h",
    "cdn": false,
-   "updated": "2026-12-18T09:01:54Z",
-   "sha256": "d2bf60b0f3989a3cc32c985294b3bf7c2e9b5143fe540cfc6b022709dbc10530",
+   "updated": "2026-12-18T17:09:32Z",
+   "sha256": "80e40999f6455d2ca9e149b186aa09ff6aedb1a927403b661c1fc374544298c0",
    "count": 22,
-   "bytes": 73240,
+   "bytes": 73149,
    "files": {
     "afc-champions-league-elite.json": {
-     "sha256": "f56b167d5c4a2c4393438b3045e9b6bd728b10374856be87c747caf964e22494",
+     "sha256": "50e3ae6e7bb91793a7c6900fba5c472158c4c9b1d9372b16d520b1d729dd2113",
      "bytes": 97
     },
     "american-major-league-soccer.json": {
-     "sha256": "4d9f91a99f2aad16da6e20b30347591bfe2a4f522155dcf7ba16f560f7ed0a90",
+     "sha256": "0a687ea41537f41c5bd45ee932013c568a5cf6d67020f0d185e0d36424136e90",
      "bytes": 644
     },
     "dutch-eredivisie.json": {
-     "sha256": "d3a2900a3ffd1cb460e0634f609d431cdcb5d8b0fc0c2ebd1da76861252f0c85",
+     "sha256": "f1ba1cc3e8ef6257e502cb1dfd297cf01abfeec1b23495cd2b2a43e716e2da07",
      "bytes": 3841
     },
     "egyptian-premier-league.json": {
-     "sha256": "8d6e92c9d2ef3de5ce30592ada38dc319202b02a8105a3c04826ac401602a6cd",
-     "bytes": 6088
+     "sha256": "3c799d03311505652bd71ad4d7b0a50216080399a2c90694d886b9a7f1cc93a8",
+     "bytes": 639
     },
     "english-premier-league.json": {
-     "sha256": "ec92234a90bf6f60f5adf14a9fc78f9c90d89c33ed975b6a10662d60d3f79f8d",
-     "bytes": 642
+     "sha256": "7c7d5568618a22de422aeab84e9b98c54382d76014cc6ac2c69730d3e5a5eb58",
+     "bytes": 4407
     },
     "french-ligue-1.json": {
-     "sha256": "63bd1ddfe11e2cb36cc85df9cee038e2f539714a3e11d5f5159797f65e571618",
+     "sha256": "4a2bb6302c225661285052ace4856b3bd946fe464d8d269378f3bf3e24526bea",
      "bytes": 85
     },
     "german-bundesliga.json": {
-     "sha256": "b2b4137aeb48ed6bfac0d1108c1e234c7e0776215a10f9f02b0dafa92814b642",
+     "sha256": "12eaf9927a2fd368fa46b16ade32b359326d27c1763cd70c463d1788f0b64b74",
      "bytes": 3838
     },
     "iraqi-premier-league.json": {
-     "sha256": "ff78a2ba7f242dcd7653f5384dcc0806b2f2dfb9afb6ae5fd84bd77d6e324adc",
+     "sha256": "2fef99c10ad97ea8db79c6f2d53feda492ca99b3fab42686f29d1cb709720532",
      "bytes": 91
     },
     "italian-serie-a.json": {
-     "sha256": "bdd6ffd8619f528cdff2f973a1dcc5dc445f68181345fcde42d324bb21c3cb0b",
+     "sha256": "ac58ec2f8d9a5f959b86b739a8b7481df2ba0bada991e0c7ebfe87692f7117de",
      "bytes": 4353
     },
     "nba.json": {
-     "sha256": "6fef33d127d6466ca4b02ae359a95a7c1d60a8c773a52c3d0e6553fe5740937c",
-     "bytes": 13485
+     "sha256": "e0feec1fd9d5025959a252dd31e6291441ccee68f228407596bf8b2236a78e72",
+     "bytes": 11717
     },
     "nfl.json": {
-     "sha256": "f2ec4caad89c522d16878a789ac384fdc8b8b0f2010a1ff3efdd8b6f7f7d60f2",
+     "sha256": "36bf00c5d3184c06ee98cb654d576a8d6ce6cc60c33b604a0ef779e7c2f7eaa0",
      "bytes": 4570
     },
     "portuguese-primeira-liga.json": {
-     "sha256": "ed5cc8f09112b4ee8028330b337fa206aea23185f0504d77275d2d42db5d3b95",
-     "bytes": 640
+     "sha256": "79fa0d7e231bee15cad808a4d558992ef92714f94df979a0743c3dd4dc1c384c",
+     "bytes": 4992
     },
     "qatar-stars-league.json": {
-     "sha256": "4a7e3d1765c13d3fc2ecc038c85163a8b1606e682170b8060090a5c7f08b3ce6",
+     "sha256": "d2818eff7dd77f86bd51a98a1c86a017bbb06cc58c47d12e8b6a327d6c6a605d",
      "bytes": 89
     },
     "report.json": {
-     "sha256": "3148449e29bf754071a322fd4af84bb2436af1f78ba2c14e0e57dfcb1a91c7b7",
-     "bytes": 7353
+     "sha256": "66093a995e713b8beab7632ecd78ec7608d56c238dc9da039b6a6bb9a2df3e55",
+     "bytes": 7346
     },
     "saudi-arabian-pro-league.json": {
-     "sha256": "c66af4ebf0c132d2762c1e8033a45ae359cdbed95c6b851cde2d4ccd8fe89304",
-     "bytes": 3435
+     "sha256": "27e05924c176a619ae5e1abe82725e3675d7ad4de305637e30e9da30fc30fd65",
+     "bytes": 3473
     },
     "saudi-first-division-league.json": {
-     "sha256": "d3950c60c17ec00b326543a9a20f10b492e5e9a5c5afe93781035ab3d7057fb3",
-     "bytes": 5026
+     "sha256": "0fea0a35eda2e7a7ab83613ec680c045ed94b69ddd1af06be3bf6b5759a12e9e",
+     "bytes": 638
     },
     "spanish-la-liga.json": {
-     "sha256": "90c56efb145541075800e0aa9ebe374b96a71a161d739a00acc62e7b90fce8c1",
-     "bytes": 641
+     "sha256": "69cc522d12e8a13927ad3d6d059f412050d2a36f48af9b11d716e0a59d70c7dd",
+     "bytes": 3893
     },
     "tournaments-report.json": {
-     "sha256": "f99fb9122ef44a1e0ce7e4c397a27ca6e3d501c012d1d120c8633c97ef55f609",
+     "sha256": "de441d1985babfd381d439d7102a83d5b036b958cec711cc811316af38644691",
      "bytes": 1857
     },
     "tournaments.json": {
-     "sha256": "36c35edb0db91d6f2490ebc8d21f5163ad2924cc499da918af5c580469dccdb2",
-     "bytes": 10792
+     "sha256": "b35235df181b86d47649de482a66f1aa51d265c2b53ef3d6b4b95ccbac69bd15",
+     "bytes": 10906
     },
     "turkish-super-lig.json": {
-     "sha256": "a756ab282949c156b3514d049eb7362a4ed112e8ff5fdc2896b85c0fbb0bcb7f",
+     "sha256": "425635aa0a98d999599892a36a5f5992883e4d0944866343ba9e5bc0c9ccc2e9",
      "bytes": 4954
     },
     "uae-pro-league.json": {
-     "sha256": "239cba0a69ab543e06e25cfed1b40080ff2a5ebd66e1223e956a919b5b3c024d",
+     "sha256": "e5c1608b7391a1a6d214e34ef52b38e2e676ad25fd0be638bb89e0c3f777d2b1",
      "bytes": 627
     },
     "uefa-champions-league.json": {
-     "sha256": "cafc5129ebab82150d59f1f2e369f6098efa9e32aa6eb7d1e3becaad1433a309",
+     "sha256": "98caeae4d160431f0a185bf84abc5657ba2ac89687b24b4449448503ede22812",
      "bytes": 92
     }
    }
@@ -29024,26 +29028,26 @@
    "v": 1,
    "about": "market prices (every 5 minutes in open hours), daily closes, currencies",
    "cdn": false,
-   "updated": "2026-12-18T08:05:49Z",
-   "sha256": "a6b2f6eafe62ef84cc76626cbf4eaa5372eb4aa2d01c551f6929a93fc5743410",
+   "updated": "2026-12-18T19:47:01Z",
+   "sha256": "eb164422ac68d683ca530ec7b502f609191ec6b41009c4e92fa26ea2f62538c8",
    "count": 4,
-   "bytes": 193349,
+   "bytes": 192982,
    "files": {
     "daily.json": {
-     "sha256": "a2915158500576b0a29a772564f44408e20cff1e652d5ade479e40db8d0b34b3",
-     "bytes": 164668
+     "sha256": "2a2f46994d00b00be2f6aef55868e619cc0bb048771442245b12ec331e29d95c",
+     "bytes": 165270
     },
     "fx.json": {
-     "sha256": "4281be54d4b1e22686c3e61e196ac3005ea091e6b6df5aa439e1ff577ce54706",
-     "bytes": 502
+     "sha256": "0dfd8ab942b460bac051eaf42c4cdc7b40e533a817f0a8a834e2c0c10fe68b57",
+     "bytes": 504
     },
     "markets.json": {
-     "sha256": "de3d3376b0ae14f96c4564c7f05cfe3cd30ac60c1027f4d32bda9a1044687209",
-     "bytes": 27974
+     "sha256": "bd1496c41c7d5decf41c40da04f59660a40661c261393a6390505a3ee4c2efee",
+     "bytes": 27002
     },
     "report.json": {
-     "sha256": "2c462883dfa9c34fb140062de4381bed79a334d35e91193ad15196fb2c1c8a20",
-     "bytes": 205
+     "sha256": "60f850ce1440719d46c527eaafc07b26ff1541ccdad0954e3f4282c8032361d5",
+     "bytes": 206
     }
    }
   },
@@ -29165,14 +29169,14 @@
    "v": 1,
    "about": "each dataset's last update and its writer's last good run (tools/status.py)",
    "cdn": false,
-   "updated": "2026-12-18T07:23:47Z",
-   "sha256": "03a4ec79e3b99bd55588c428bb55703e9c65eb31d1532ff3f84de9dd9d32131c",
+   "updated": "2026-12-18T19:20:18Z",
+   "sha256": "032a49f33fe0d921df13f8573d6a686dc3e876fdeace042c237882f7ea3fe2ee",
    "count": 1,
-   "bytes": 4031,
+   "bytes": 4018,
    "files": {
     "status.json": {
-     "sha256": "70449484ec4a3b348b1e7fca79f96caa09311d644a44ba81f75abb2afda6f593",
-     "bytes": 4031
+     "sha256": "996cec5c6bfdc70c16a9b93274c315c35f4b8de93ec4a4118453f4216aef78a5",
+     "bytes": 4018
     }
    }
   }

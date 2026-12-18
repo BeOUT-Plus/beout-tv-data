@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-17T21:42:03Z",
- "events": 29123,
- "new": 0,
- "updated_events": 6,
+ "updated": "2026-12-18T02:55:44Z",
+ "events": 29129,
+ "new": 6,
+ "updated_events": 0,
  "pruned": 0,
  "leagues": 31,
  "seasons": 110,
- "teams": 832,
- "pairs": 6099,
- "bytes": 17320562,
- "seconds": 1.62,
+ "teams": 836,
+ "pairs": 6104,
+ "bytes": 17328068,
+ "seconds": 1.86,
  "problems": [],
- "last_live": "2026-12-17T19:54:36Z",
- "live_requests": 2,
+ "last_live": "2026-12-18T02:40:48Z",
+ "live_requests": 4,
  "backfill": {
   "games": 12866,
   "names_not_found": 2
@@ -20,9 +20,9 @@
  "followed": {
   "4668": {
    "name": "Saudi Pro League",
-   "last_result": "2026-12-16T16:00:00Z",
+   "last_result": "2026-12-17T16:00:00Z",
    "games_10d": 16,
-   "results_10d": 14,
+   "results_10d": 15,
    "without_result": 0
   },
   "4339": {

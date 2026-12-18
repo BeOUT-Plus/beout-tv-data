@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T11:55:40Z",
+ "checked": "2026-12-18T11:34:11Z",
  "rows": [
   {
    "name": "0 Quran Radio, Saudi Arabia",
@@ -20,7 +20,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 52.8,
+    "wall_s": 54.6,
     "err": ""
    },
    "ok": true
@@ -36,7 +36,7 @@
     },
     {
      "status": 200,
-     "url": "http://n0b.radiojar.com/8s5u5tpdtwzuv?rj-ttl=5&rj-tok=AAABooPZNb8AAENewO1DHqIFsA",
+     "url": "http://n06.radiojar.com/8s5u5tpdtwzuv?rj-ttl=5&rj-tok=AAABoojsA_QA5XBP4_ezNHO2kg",
      "err": ""
     }
    ],
@@ -49,7 +49,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 55.0,
+    "wall_s": 54.7,
     "err": ""
    },
    "ok": true
@@ -73,7 +73,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.7,
+    "wall_s": 45.1,
     "err": ""
    },
    "ok": true
@@ -97,7 +97,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.7,
+    "wall_s": 44.5,
     "err": ""
    },
    "ok": true
@@ -121,7 +121,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.5,
+    "wall_s": 45.1,
     "err": ""
    },
    "ok": true
@@ -145,7 +145,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.5,
+    "wall_s": 45.0,
     "err": ""
    },
    "ok": true
@@ -169,7 +169,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.9,
+    "wall_s": 44.8,
     "err": ""
    },
    "ok": true
@@ -217,7 +217,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.8,
+    "wall_s": 44.6,
     "err": ""
    },
    "ok": true
@@ -241,7 +241,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 45.0,
+    "wall_s": 44.6,
     "err": ""
    },
    "ok": true
@@ -265,7 +265,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.5,
+    "wall_s": 44.7,
     "err": ""
    },
    "ok": true
@@ -289,7 +289,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 45.1,
+    "wall_s": 44.8,
     "err": ""
    },
    "ok": true
@@ -313,7 +313,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 53.5,
+    "wall_s": 53.4,
     "err": ""
    },
    "ok": true
@@ -329,7 +329,7 @@
     },
     {
      "status": 200,
-     "url": "http://n0a.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABooPjp5cA3mkJe3Kg8Y8FTQ",
+     "url": "http://n02.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABooj2ej4A5oAhO0-T9H5ECw",
      "err": ""
     }
    ],
@@ -407,15 +407,15 @@
    ],
    "cleartext_blocked": [],
    "probe": {
-    "audio": true,
-    "codec": "mp3",
-    "rate": "44100",
-    "err": ""
+    "audio": false,
+    "codec": null,
+    "rate": null,
+    "err": "https://radio.xecod.com/station/quran-cairo: Server returned 5XX Server Error reply"
    },
    "play": {
     "ok": false,
-    "wall_s": 1.9,
-    "err": ""
+    "wall_s": 0,
+    "err": "no audio stream"
    },
    "ok": false
   },
@@ -434,7 +434,7 @@
     "audio": false,
     "codec": null,
     "rate": null,
-    "err": "https://radio.xecod.com/listen/quran-cairo: Invalid data found when processing input"
+    "err": "https://radio.xecod.com/listen/quran-cairo: Server returned 5XX Server Error reply"
    },
    "play": {
     "ok": false,

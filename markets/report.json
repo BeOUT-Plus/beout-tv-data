@@ -1,16 +1,16 @@
 {
- "asked": 105,
- "ok": 105,
+ "asked": 5,
+ "ok": 5,
  "failed": [],
  "notfound": [],
- "skipped": 0,
+ "skipped": 100,
  "stopped": "",
  "providers": [
   "yahoo"
  ],
- "daily_asked": 103,
- "daily_ok": 102,
+ "daily_asked": 1,
+ "daily_ok": 0,
  "daily_failed": 0,
- "fx_ok": 35,
- "requests": 251
+ "fx_ok": 0,
+ "requests": 7
 }

@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-18T23:23:05Z",
- "events": 29135,
- "new": 5,
- "updated_events": 7,
+ "updated": "2026-12-19T08:47:07Z",
+ "events": 29165,
+ "new": 0,
+ "updated_events": 0,
  "pruned": 0,
  "leagues": 31,
  "seasons": 110,
- "teams": 836,
- "pairs": 6111,
- "bytes": 17335913,
- "seconds": 1.25,
+ "teams": 838,
+ "pairs": 6115,
+ "bytes": 17354867,
+ "seconds": 1.23,
  "problems": [],
- "last_live": "2026-12-18T15:41:38Z",
- "live_requests": 2,
+ "last_live": "2026-12-19T02:44:34Z",
+ "live_requests": 4,
  "backfill": {
   "games": 12866,
   "names_not_found": 2
@@ -83,16 +83,16 @@
   },
   "4520": {
    "name": "Moroccan Championship",
-   "last_result": "2026-12-13T20:00:00Z",
-   "games_10d": 9,
-   "results_10d": 9,
+   "last_result": "2026-12-18T20:00:00Z",
+   "games_10d": 10,
+   "results_10d": 10,
    "without_result": 0
   },
   "4346": {
    "name": "American Major League Soccer",
-   "last_result": "2026-12-13T02:00:00Z",
-   "games_10d": 2,
-   "results_10d": 2,
+   "last_result": "2026-12-19T02:00:00Z",
+   "games_10d": 3,
+   "results_10d": 3,
    "without_result": 0
   },
   "5627": {
@@ -119,15 +119,15 @@
   "4332": {
    "name": "Italian Serie A",
    "last_result": "2026-12-18T19:45:00Z",
-   "games_10d": 11,
-   "results_10d": 11,
+   "games_10d": 12,
+   "results_10d": 12,
    "without_result": 0
   },
   "4331": {
    "name": "German Bundesliga",
    "last_result": "2026-12-18T19:30:00Z",
-   "games_10d": 9,
-   "results_10d": 9,
+   "games_10d": 10,
+   "results_10d": 10,
    "without_result": 0
   },
   "4334": {

@@ -1,5 +1,5 @@
 {
- "requests": 258,
+ "requests": 238,
  "leagues": {
   "Saudi-Arabian Pro League": {
    "id": "4668",
@@ -20,7 +20,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 6,
+    "games by id": 4,
     "games by name": 0,
     "last form": "id"
    },
@@ -65,8 +65,8 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-14",
-     "2026-12-14"
+     "2026-12-19",
+     "2026-12-19"
     ]
    },
    "eventsday": {
@@ -240,8 +240,8 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-18",
-     "2026-12-18"
+     "2026-12-19",
+     "2026-12-19"
     ]
    },
    "eventsday": {
@@ -445,11 +445,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 30,
+    "games by id": 27,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 28
+   "events": 26
   },
   "NFL": {
    "id": "4391",

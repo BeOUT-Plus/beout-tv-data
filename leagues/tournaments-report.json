@@ -12,7 +12,8 @@
   },
   "UEFA Conference League": {
    "asked": 3,
-   "games": 3
+   "games": 0,
+   "kept": 0
   },
   "UEFA Nations League": {
    "asked": 3,
@@ -66,11 +67,12 @@
   },
   "CAF Champions League": {
    "asked": 3,
-   "games": 5
+   "games": 7
   },
   "Copa del Rey": {
    "asked": 3,
-   "games": 3
+   "games": 0,
+   "kept": 0
   },
   "FA Cup": {
    "asked": 3,
@@ -89,7 +91,7 @@
   },
   "Coupe de France": {
    "asked": 3,
-   "games": 6
+   "games": 9
   },
   "Saudi King Cup": {
    "asked": 3,
@@ -122,6 +124,6 @@
    "kept": 0
   }
  },
- "requests": 82,
+ "requests": 81,
  "problems": []
 }

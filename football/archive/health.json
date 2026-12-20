@@ -1,20 +1,19 @@
 {
- "updated": "2026-12-20T02:33:49Z",
- "events": 29168,
+ "updated": "2026-12-20T12:27:47Z",
+ "events": 29172,
  "new": 0,
- "updated_events": 0,
+ "updated_events": 3,
  "pruned": 0,
  "leagues": 32,
- "seasons": 111,
+ "seasons": 110,
  "teams": 838,
- "pairs": 6125,
- "bytes": 17360766,
- "seconds": 1.03,
- "problems": [
-  "Saudi Pro League (4668): 1 games played 2 to 10 days ago have no result"
- ],
- "last_live": "2026-12-20T00:48:34Z",
+ "pairs": 6131,
+ "bytes": 17279322,
+ "seconds": 1.32,
+ "problems": [],
+ "last_live": "2026-12-20T12:27:39Z",
  "live_requests": 3,
+ "live_games": 3,
  "backfill": {
   "games": 12866,
   "names_not_found": 2
@@ -24,8 +23,8 @@
    "name": "Saudi Pro League",
    "last_result": "2026-12-18T14:45:00Z",
    "games_10d": 18,
-   "results_10d": 17,
-   "without_result": 1
+   "results_10d": 18,
+   "without_result": 0
   },
   "4339": {
    "name": "Turkish Super Lig",
@@ -79,8 +78,8 @@
   "5056": {
    "name": "Iraqi Premier League",
    "last_result": "2027-05-21T15:30:00Z",
-   "games_10d": 10,
-   "results_10d": 10,
+   "games_10d": 9,
+   "results_10d": 9,
    "without_result": 0
   },
   "4520": {
@@ -108,14 +107,14 @@
    "name": "English Premier League",
    "last_result": "2026-12-19T17:30:00Z",
    "games_10d": 15,
-   "results_10d": 14,
+   "results_10d": 15,
    "without_result": 0
   },
   "4335": {
    "name": "Spanish La Liga",
-   "last_result": "2026-12-19T15:15:00Z",
+   "last_result": "2026-12-19T20:00:00Z",
    "games_10d": 14,
-   "results_10d": 12,
+   "results_10d": 14,
    "without_result": 0
   },
   "4332": {
@@ -129,7 +128,7 @@
    "name": "German Bundesliga",
    "last_result": "2026-12-19T17:30:00Z",
    "games_10d": 15,
-   "results_10d": 14,
+   "results_10d": 15,
    "without_result": 0
   },
   "4334": {
@@ -141,9 +140,9 @@
   },
   "4344": {
    "name": "Portuguese Primeira Liga",
-   "last_result": "2026-12-19T18:00:00Z",
+   "last_result": "2026-12-19T20:30:00Z",
    "games_10d": 11,
-   "results_10d": 10,
+   "results_10d": 11,
    "without_result": 0
   },
   "4337": {

@@ -1,5 +1,5 @@
 {
- "requests": 238,
+ "requests": 258,
  "leagues": {
   "Saudi-Arabian Pro League": {
    "id": "4668",
@@ -24,7 +24,7 @@
     "games by name": 0,
     "last form": "id"
    },
-   "events": 4
+   "events": 2
   },
   "Saudi First Division League": {
    "id": "5627",
@@ -70,7 +70,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 10,
+    "games by id": 13,
     "games by name": 0,
     "last form": "id"
    },
@@ -195,7 +195,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 9,
+    "games by id": 10,
     "games by name": 0,
     "last form": "id"
    },
@@ -249,7 +249,7 @@
     "games by name": 0,
     "last form": "id"
    },
-   "events": 9
+   "events": 7
   },
   "Egyptian Premier League": {
    "id": "4829",
@@ -432,24 +432,24 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-19",
-     "2026-12-19"
+     "2026-12-20",
+     "2026-12-20"
     ]
    },
    "past": {
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-19",
-     "2026-12-19"
+     "2026-12-20",
+     "2026-12-20"
     ]
    },
    "eventsday": {
-    "games by id": 27,
+    "games by id": 30,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 26
+   "events": 28
   },
   "NFL": {
    "id": "4391",
@@ -465,12 +465,12 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-19",
-     "2026-12-19"
+     "2026-12-20",
+     "2026-12-20"
     ]
    },
    "eventsday": {
-    "games by id": 12,
+    "games by id": 15,
     "games by name": 0,
     "last form": "id"
    },

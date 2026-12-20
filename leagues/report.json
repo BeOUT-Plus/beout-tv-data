@@ -1,5 +1,5 @@
 {
- "requests": 257,
+ "requests": 234,
  "leagues": {
   "Saudi-Arabian Pro League": {
    "id": "4668",
@@ -20,7 +20,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 4,
+    "games by id": 2,
     "games by name": 0,
     "last form": "id"
    },
@@ -45,11 +45,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 0,
+    "games by id": 9,
     "games by name": 0,
-    "last form": "name"
+    "last form": "id"
    },
-   "events": 1
+   "events": 9
   },
   "English Premier League": {
    "id": "4328",
@@ -115,16 +115,16 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-19",
-     "2026-12-19"
+     "2026-12-20",
+     "2026-12-20"
     ]
    },
    "eventsday": {
-    "games by id": 8,
+    "games by id": 6,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 8
+   "events": 7
   },
   "German Bundesliga": {
    "id": "4331",
@@ -145,11 +145,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 7,
+    "games by id": 6,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 8
+   "events": 7
   },
   "French Ligue 1": {
    "id": "4334",
@@ -215,16 +215,16 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-19",
-     "2026-12-19"
+     "2026-12-20",
+     "2026-12-20"
     ]
    },
    "eventsday": {
-    "games by id": 7,
+    "games by id": 6,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 8
+   "events": 7
   },
   "Turkish Super Lig": {
    "id": "4339",
@@ -240,12 +240,12 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-19",
-     "2026-12-19"
+     "2026-12-20",
+     "2026-12-20"
     ]
    },
    "eventsday": {
-    "games by id": 9,
+    "games by id": 7,
     "games by name": 0,
     "last form": "id"
    },
@@ -445,11 +445,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 30,
+    "games by id": 27,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 28
+   "events": 26
   },
   "NFL": {
    "id": "4391",
@@ -470,7 +470,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 15,
+    "games by id": 14,
     "games by name": 0,
     "last form": "id"
    },

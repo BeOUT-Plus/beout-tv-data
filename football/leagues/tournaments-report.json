@@ -100,7 +100,7 @@
   },
   "Saudi Super Cup": {
    "asked": 3,
-   "games": 1
+   "games": 2
   },
   "FIFA Club World Cup": {
    "asked": 3,
@@ -123,6 +123,6 @@
    "kept": 0
   }
  },
- "requests": 82,
+ "requests": 81,
  "problems": []
 }

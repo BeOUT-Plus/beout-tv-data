@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-20T12:27:47Z",
- "events": 29172,
+ "updated": "2026-12-20T17:31:09Z",
+ "events": 29173,
  "new": 0,
- "updated_events": 3,
+ "updated_events": 12,
  "pruned": 0,
  "leagues": 32,
  "seasons": 110,
  "teams": 838,
- "pairs": 6131,
- "bytes": 17279322,
- "seconds": 1.32,
+ "pairs": 6136,
+ "bytes": 17280317,
+ "seconds": 1.28,
  "problems": [],
- "last_live": "2026-12-20T12:27:39Z",
- "live_requests": 3,
- "live_games": 3,
+ "last_live": "2026-12-20T17:28:29Z",
+ "live_requests": 15,
+ "live_games": 14,
  "backfill": {
   "games": 12866,
   "names_not_found": 2
@@ -22,15 +22,15 @@
   "4668": {
    "name": "Saudi Pro League",
    "last_result": "2026-12-18T14:45:00Z",
-   "games_10d": 18,
-   "results_10d": 18,
+   "games_10d": 15,
+   "results_10d": 15,
    "without_result": 0
   },
   "4339": {
    "name": "Turkish Super Lig",
-   "last_result": "2026-12-19T16:00:00Z",
-   "games_10d": 14,
-   "results_10d": 13,
+   "last_result": "2026-12-20T10:30:00Z",
+   "games_10d": 16,
+   "results_10d": 14,
    "without_result": 0
   },
   "4480": {
@@ -50,8 +50,8 @@
   "4829": {
    "name": "Egyptian Premier League",
    "last_result": "2026-12-16T18:00:00Z",
-   "games_10d": 14,
-   "results_10d": 14,
+   "games_10d": 12,
+   "results_10d": 12,
    "without_result": 0
   },
   "5649": {
@@ -78,8 +78,8 @@
   "5056": {
    "name": "Iraqi Premier League",
    "last_result": "2027-05-21T15:30:00Z",
-   "games_10d": 9,
-   "results_10d": 9,
+   "games_10d": 8,
+   "results_10d": 8,
    "without_result": 0
   },
   "4520": {
@@ -112,21 +112,21 @@
   },
   "4335": {
    "name": "Spanish La Liga",
-   "last_result": "2026-12-19T20:00:00Z",
-   "games_10d": 14,
+   "last_result": "2026-12-20T15:15:00Z",
+   "games_10d": 15,
    "results_10d": 14,
    "without_result": 0
   },
   "4332": {
    "name": "Italian Serie A",
    "last_result": "2026-12-19T19:45:00Z",
-   "games_10d": 15,
+   "games_10d": 16,
    "results_10d": 15,
    "without_result": 0
   },
   "4331": {
    "name": "German Bundesliga",
-   "last_result": "2026-12-19T17:30:00Z",
+   "last_result": "2026-12-20T14:30:00Z",
    "games_10d": 15,
    "results_10d": 15,
    "without_result": 0
@@ -148,7 +148,7 @@
   "4337": {
    "name": "Dutch Eredivisie",
    "last_result": "2026-12-19T17:45:00Z",
-   "games_10d": 12,
+   "games_10d": 15,
    "results_10d": 11,
    "without_result": 0
   }

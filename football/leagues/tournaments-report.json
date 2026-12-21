@@ -67,7 +67,7 @@
   },
   "CAF Champions League": {
    "asked": 3,
-   "games": 5
+   "games": 3
   },
   "Copa del Rey": {
    "asked": 3,
@@ -91,7 +91,7 @@
   },
   "Coupe de France": {
    "asked": 3,
-   "games": 6
+   "games": 4
   },
   "Saudi King Cup": {
    "asked": 3,
@@ -100,7 +100,7 @@
   },
   "Saudi Super Cup": {
    "asked": 3,
-   "games": 2
+   "games": 1
   },
   "FIFA Club World Cup": {
    "asked": 3,
@@ -123,6 +123,6 @@
    "kept": 0
   }
  },
- "requests": 81,
+ "requests": 82,
  "problems": []
 }

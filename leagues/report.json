@@ -1,5 +1,5 @@
 {
- "requests": 227,
+ "requests": 255,
  "leagues": {
   "Saudi-Arabian Pro League": {
    "id": "4668",
@@ -45,7 +45,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 9,
+    "games by id": 12,
     "games by name": 0,
     "last form": "id"
    },
@@ -74,7 +74,7 @@
     "games by name": 0,
     "last form": "id"
    },
-   "events": 13
+   "events": 10
   },
   "Spanish La Liga": {
    "id": "4335",
@@ -99,7 +99,7 @@
     "games by name": 0,
     "last form": "id"
    },
-   "events": 7
+   "events": 5
   },
   "Italian Serie A": {
    "id": "4332",
@@ -124,7 +124,7 @@
     "games by name": 0,
     "last form": "id"
    },
-   "events": 6
+   "events": 4
   },
   "German Bundesliga": {
    "id": "4331",
@@ -149,7 +149,7 @@
     "games by name": 0,
     "last form": "id"
    },
-   "events": 6
+   "events": 3
   },
   "French Ligue 1": {
    "id": "4334",
@@ -195,7 +195,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 10,
+    "games by id": 13,
     "games by name": 0,
     "last form": "id"
    },
@@ -224,7 +224,7 @@
     "games by name": 0,
     "last form": "id"
    },
-   "events": 6
+   "events": 4
   },
   "Turkish Super Lig": {
    "id": "4339",
@@ -249,7 +249,7 @@
     "games by name": 0,
     "last form": "id"
    },
-   "events": 7
+   "events": 4
   },
   "Egyptian Premier League": {
    "id": "4829",
@@ -432,28 +432,11 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-20",
-     "2026-12-20"
+     "2026-12-22",
+     "2026-12-22"
     ]
    },
    "past": {
-    "count": 1,
-    "capped": false,
-    "range": [
-     "2026-12-20",
-     "2026-12-20"
-    ]
-   },
-   "eventsday": {
-    "games by id": 27,
-    "games by name": 0,
-    "last form": "id"
-   },
-   "events": 26
-  },
-  "NFL": {
-   "id": "4391",
-   "next": {
     "count": 1,
     "capped": false,
     "range": [
@@ -461,16 +444,33 @@
      "2026-12-21"
     ]
    },
+   "eventsday": {
+    "games by id": 30,
+    "games by name": 0,
+    "last form": "id"
+   },
+   "events": 28
+  },
+  "NFL": {
+   "id": "4391",
+   "next": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-22",
+     "2026-12-22"
+    ]
+   },
    "past": {
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-20",
-     "2026-12-20"
+     "2026-12-21",
+     "2026-12-21"
     ]
    },
    "eventsday": {
-    "games by id": 14,
+    "games by id": 15,
     "games by name": 0,
     "last form": "id"
    },

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T20:43:07Z",
- "events": 29184,
+ "updated": "2026-12-22T02:37:36Z",
+ "events": 29187,
  "new": 0,
  "updated_events": 0,
  "pruned": 0,
@@ -8,13 +8,13 @@
  "seasons": 110,
  "teams": 839,
  "pairs": 6150,
- "bytes": 17293988,
- "seconds": 1.42,
+ "bytes": 17295826,
+ "seconds": 1.44,
  "problems": [
   "Dutch Eredivisie (4337): 1 games played 2 to 10 days ago have no result"
  ],
- "last_live": "2026-12-21T13:27:29Z",
- "live_requests": 2,
+ "last_live": "2026-12-21T21:48:31Z",
+ "live_requests": 3,
  "backfill": {
   "games": 12866,
   "names_not_found": 2
@@ -22,16 +22,16 @@
  "followed": {
   "4668": {
    "name": "Saudi Pro League",
-   "last_result": "2026-12-18T14:45:00Z",
-   "games_10d": 13,
-   "results_10d": 12,
+   "last_result": "2026-12-21T17:00:00Z",
+   "games_10d": 14,
+   "results_10d": 14,
    "without_result": 0
   },
   "4339": {
    "name": "Turkish Super Lig",
-   "last_result": "2026-12-20T16:00:00Z",
-   "games_10d": 16,
-   "results_10d": 16,
+   "last_result": "2026-12-21T17:00:00Z",
+   "games_10d": 17,
+   "results_10d": 17,
    "without_result": 0
   },
   "4480": {
@@ -106,16 +106,16 @@
   },
   "4328": {
    "name": "English Premier League",
-   "last_result": "2026-12-20T16:30:00Z",
-   "games_10d": 19,
-   "results_10d": 19,
+   "last_result": "2026-12-21T20:00:00Z",
+   "games_10d": 20,
+   "results_10d": 20,
    "without_result": 0
   },
   "4335": {
    "name": "Spanish La Liga",
-   "last_result": "2026-12-20T20:00:00Z",
-   "games_10d": 18,
-   "results_10d": 18,
+   "last_result": "2026-12-21T20:00:00Z",
+   "games_10d": 19,
+   "results_10d": 19,
    "without_result": 0
   },
   "4332": {
@@ -141,9 +141,9 @@
   },
   "4344": {
    "name": "Portuguese Primeira Liga",
-   "last_result": "2026-12-20T20:30:00Z",
-   "games_10d": 13,
-   "results_10d": 13,
+   "last_result": "2026-12-21T20:45:00Z",
+   "games_10d": 15,
+   "results_10d": 15,
    "without_result": 0
   },
   "4337": {

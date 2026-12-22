@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:37:36Z",
+ "updated": "2026-12-22T09:47:16Z",
  "events": 29187,
  "new": 0,
  "updated_events": 0,
@@ -7,14 +7,14 @@
  "leagues": 32,
  "seasons": 110,
  "teams": 839,
- "pairs": 6150,
- "bytes": 17295826,
- "seconds": 1.44,
+ "pairs": 6152,
+ "bytes": 17295967,
+ "seconds": 1.89,
  "problems": [
   "Dutch Eredivisie (4337): 1 games played 2 to 10 days ago have no result"
  ],
- "last_live": "2026-12-21T21:48:31Z",
- "live_requests": 3,
+ "last_live": "2026-12-22T03:13:46Z",
+ "live_requests": 6,
  "backfill": {
   "games": 12866,
   "names_not_found": 2

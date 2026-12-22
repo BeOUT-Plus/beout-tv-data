@@ -41,12 +41,12 @@
    "teams": 20
   },
   "2026-2027": {
-   "at": "2026-12-21T07:19:50Z",
+   "at": "2026-12-22T07:37:03Z",
    "complete": false,
    "current": true,
    "expected": 380,
    "expected_sure": true,
-   "finished": 159,
+   "finished": 160,
    "games": 380,
    "teams": 20
   }
@@ -93,7 +93,7 @@
    "teams": 19
   },
   "2026-2027": {
-   "at": "2026-12-21T07:20:08Z",
+   "at": "2026-12-22T07:37:18Z",
    "complete": false,
    "current": true,
    "expected": 306,
@@ -145,7 +145,7 @@
    "teams": 20
   },
   "2026-2027": {
-   "at": "2026-12-21T07:20:00Z",
+   "at": "2026-12-22T07:37:19Z",
    "complete": false,
    "current": true,
    "expected": 380,
@@ -197,7 +197,7 @@
    "teams": 21
   },
   "2026-2027": {
-   "at": "2026-12-21T07:20:18Z",
+   "at": "2026-12-22T07:37:26Z",
    "complete": false,
    "current": true,
    "expected": 306,
@@ -249,12 +249,12 @@
    "teams": 20
   },
   "2026-2027": {
-   "at": "2026-12-21T07:19:58Z",
+   "at": "2026-12-22T07:37:06Z",
    "complete": false,
    "current": true,
    "expected": 380,
    "expected_sure": true,
-   "finished": 171,
+   "finished": 172,
    "games": 380,
    "teams": 20
   }
@@ -301,7 +301,7 @@
    "teams": 24
   },
   "2026-2027": {
-   "at": "2026-12-21T07:20:28Z",
+   "at": "2026-12-22T07:37:34Z",
    "complete": false,
    "current": true,
    "expected": 306,
@@ -353,12 +353,12 @@
    "teams": 18
   },
   "2026-2027": {
-   "at": "2026-12-21T07:18:52Z",
+   "at": "2026-12-22T07:36:07Z",
    "complete": false,
    "current": true,
    "expected": 306,
    "expected_sure": true,
-   "finished": 143,
+   "finished": 144,
    "games": 306,
    "teams": 18
   }
@@ -405,12 +405,12 @@
    "teams": 19
   },
   "2026-2027": {
-   "at": "2026-12-21T07:20:20Z",
+   "at": "2026-12-22T07:37:37Z",
    "complete": false,
    "current": true,
    "expected": 306,
    "expected_sure": true,
-   "finished": 130,
+   "finished": 132,
    "games": 306,
    "teams": 18
   }
@@ -457,7 +457,7 @@
    "teams": 30
   },
   "2026": {
-   "at": "2026-12-21T07:19:41Z",
+   "at": "2026-12-22T07:36:50Z",
    "complete": false,
    "current": true,
    "expected": null,
@@ -519,7 +519,7 @@
    "teams": 82
   },
   "2026-2027": {
-   "at": "2026-12-21T07:18:52Z",
+   "at": "2026-12-22T07:36:05Z",
    "complete": false,
    "current": true,
    "expected": null,
@@ -571,7 +571,7 @@
    "teams": 18
   },
   "2026-2027": {
-   "at": "2026-12-21T07:19:37Z",
+   "at": "2026-12-22T07:36:50Z",
    "complete": false,
    "current": true,
    "expected": 240,
@@ -623,7 +623,7 @@
    "teams": 13
   },
   "2026-2027": {
-   "at": "2026-12-21T07:19:23Z",
+   "at": "2026-12-22T07:36:35Z",
    "complete": false,
    "current": true,
    "expected": 132,
@@ -675,12 +675,12 @@
    "teams": 18
   },
   "2026-2027": {
-   "at": "2026-12-21T07:18:52Z",
+   "at": "2026-12-22T07:36:05Z",
    "complete": false,
    "current": true,
    "expected": 306,
    "expected_sure": true,
-   "finished": 142,
+   "finished": 144,
    "games": 306,
    "teams": 18
   }
@@ -727,7 +727,7 @@
    "teams": 14
   },
   "2026-2027": {
-   "at": "2026-12-21T07:19:20Z",
+   "at": "2026-12-22T07:36:36Z",
    "complete": false,
    "current": true,
    "expected": 182,
@@ -779,7 +779,7 @@
    "teams": 26
   },
   "2026-2027": {
-   "at": "2026-12-21T07:19:05Z",
+   "at": "2026-12-22T07:36:20Z",
    "complete": false,
    "current": true,
    "expected": null,
@@ -831,7 +831,7 @@
    "teams": 21
   },
   "2026-2027": {
-   "at": "2026-12-21T07:19:12Z",
+   "at": "2026-12-22T07:36:21Z",
    "complete": false,
    "current": true,
    "expected": null,
@@ -883,7 +883,7 @@
    "teams": 21
   },
   "2026-2027": {
-   "at": "2026-12-21T07:19:28Z",
+   "at": "2026-12-22T07:36:47Z",
    "complete": false,
    "current": true,
    "expected": 380,
@@ -915,12 +915,12 @@
    "teams": 18
   },
   "2026-2027": {
-   "at": "2026-12-21T07:19:42Z",
+   "at": "2026-12-22T07:37:03Z",
    "complete": false,
    "current": true,
    "expected": 306,
    "expected_sure": false,
-   "finished": 134,
+   "finished": 137,
    "games": 171,
    "teams": 18
   }
@@ -937,7 +937,7 @@
    "teams": 32
   },
   "2025-2026": {
-   "at": "2026-12-21T07:19:06Z",
+   "at": "2026-12-22T07:36:28Z",
    "complete": false,
    "current": true,
    "expected": null,

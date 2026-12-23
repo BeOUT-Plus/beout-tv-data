@@ -1,5 +1,5 @@
 {
- "requests": 249,
+ "requests": 231,
  "leagues": {
   "Saudi-Arabian Pro League": {
    "id": "4668",
@@ -20,7 +20,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 2,
+    "games by id": 0,
     "games by name": 0,
     "last form": "id"
    },
@@ -40,16 +40,16 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-22",
-     "2026-12-22"
+     "2026-12-23",
+     "2026-12-23"
     ]
    },
    "eventsday": {
-    "games by id": 18,
+    "games by id": 15,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 12
+   "events": 14
   },
   "English Premier League": {
    "id": "4328",
@@ -70,11 +70,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 13,
+    "games by id": 0,
     "games by name": 0,
-    "last form": "id"
+    "last form": "name"
    },
-   "events": 11
+   "events": 1
   },
   "Spanish La Liga": {
    "id": "4335",
@@ -95,11 +95,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 1,
+    "games by id": 0,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 1
+   "events": 0
   },
   "Italian Serie A": {
    "id": "4332",
@@ -195,11 +195,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 11,
+    "games by id": 9,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 10
+   "events": 8
   },
   "Dutch Eredivisie": {
    "id": "4337",
@@ -245,7 +245,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 1,
+    "games by id": 0,
     "games by name": 0,
     "last form": "id"
    },
@@ -290,8 +290,8 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-13",
-     "2026-12-13"
+     "2026-12-23",
+     "2026-12-23"
     ]
    },
    "eventsday": {
@@ -299,7 +299,7 @@
     "games by name": 0,
     "last form": "id"
    },
-   "events": 10
+   "events": 12
   },
   "Qatar Stars League": {
    "id": "4663",
@@ -345,11 +345,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 0,
+    "games by id": 9,
     "games by name": 0,
-    "last form": "name"
+    "last form": "id"
    },
-   "events": 1
+   "events": 9
   },
   "AFC Champions League Elite": {
    "id": "4719",
@@ -357,8 +357,8 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2027-02-08",
-     "2027-02-08"
+     "2026-12-27",
+     "2026-12-27"
     ]
    },
    "past": {
@@ -372,9 +372,9 @@
    "eventsday": {
     "games by id": 0,
     "games by name": 0,
-    "last form": "id"
+    "last form": "name"
    },
-   "events": 0
+   "events": 1
   },
   "UEFA Champions League": {
    "id": "4480",
@@ -445,11 +445,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 30,
+    "games by id": 27,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 27
+   "events": 24
   },
   "NFL": {
    "id": "4391",
@@ -470,11 +470,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 12,
+    "games by id": 11,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 11
+   "events": 10
   }
  },
  "problems": []

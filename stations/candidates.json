@@ -19,7 +19,7 @@
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 0,
+   "votes": 1,
    "cc": "EG"
   },
   {
@@ -30,7 +30,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 0,
+   "votes": 1,
    "cc": "EG"
   },
   {
@@ -41,7 +41,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 0,
+   "votes": 2,
    "cc": "EG"
   },
   {
@@ -52,7 +52,7 @@
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 7,
+   "votes": 25,
    "cc": "EG"
   },
   {
@@ -63,7 +63,7 @@
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 13,
+   "votes": 37,
    "cc": "EG"
   },
   {
@@ -107,7 +107,7 @@
    "codec": "AAC",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 3,
+   "votes": 8,
    "cc": "KW"
   },
   {
@@ -118,7 +118,7 @@
    "codec": "AAC+",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 2,
+   "votes": 6,
    "cc": "KW"
   },
   {
@@ -129,7 +129,7 @@
    "codec": "AAC+",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 1,
+   "votes": 2,
    "cc": "KW"
   },
   {
@@ -173,7 +173,7 @@
    "codec": "AAC",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 1,
+   "votes": 4,
    "cc": "KW"
   },
   {
@@ -184,7 +184,7 @@
    "codec": "AAC+",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 1,
+   "votes": 3,
    "cc": "KW"
   },
   {
@@ -195,7 +195,7 @@
    "codec": "AAC+",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 4,
+   "votes": 5,
    "cc": "KW"
   },
   {
@@ -206,7 +206,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 1,
+   "votes": 2,
    "cc": "KW"
   },
   {
@@ -250,7 +250,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 1,
+   "votes": 2,
    "cc": "KW"
   },
   {
@@ -349,7 +349,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 0,
+   "votes": 1,
    "cc": "KW"
   },
   {
@@ -514,7 +514,7 @@
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 0,
+   "votes": 2,
    "cc": "SA"
   },
   {
@@ -525,7 +525,7 @@
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 1,
+   "votes": 4,
    "cc": "SA"
   }
  ],

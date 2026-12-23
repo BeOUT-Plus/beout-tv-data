@@ -1,20 +1,18 @@
 {
- "updated": "2026-12-23T01:00:15Z",
- "events": 29191,
+ "updated": "2026-12-23T09:17:29Z",
+ "events": 29194,
  "new": 0,
  "updated_events": 0,
  "pruned": 0,
  "leagues": 32,
  "seasons": 110,
  "teams": 839,
- "pairs": 6159,
- "bytes": 17296414,
- "seconds": 1.46,
- "problems": [
-  "Dutch Eredivisie (4337): 1 games played 2 to 10 days ago have no result"
- ],
- "last_live": "2026-12-22T22:29:55Z",
- "live_requests": 1,
+ "pairs": 6162,
+ "bytes": 17299045,
+ "seconds": 0.98,
+ "problems": [],
+ "last_live": "2026-12-23T02:52:37Z",
+ "live_requests": 2,
  "backfill": {
   "games": 12866,
   "names_not_found": 2
@@ -93,8 +91,8 @@
   "4346": {
    "name": "American Major League Soccer",
    "last_result": "2026-12-19T02:00:00Z",
-   "games_10d": 2,
-   "results_10d": 2,
+   "games_10d": 1,
+   "results_10d": 1,
    "without_result": 0
   },
   "5627": {
@@ -150,8 +148,8 @@
    "name": "Dutch Eredivisie",
    "last_result": "2026-12-20T19:00:00Z",
    "games_10d": 14,
-   "results_10d": 13,
-   "without_result": 1
+   "results_10d": 14,
+   "without_result": 0
   }
  }
 }

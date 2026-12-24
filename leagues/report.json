@@ -1,5 +1,5 @@
 {
- "requests": 231,
+ "requests": 251,
  "leagues": {
   "Saudi-Arabian Pro League": {
    "id": "4668",
@@ -20,7 +20,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 0,
+    "games by id": 3,
     "games by name": 0,
     "last form": "id"
    },
@@ -49,7 +49,7 @@
     "games by name": 0,
     "last form": "id"
    },
-   "events": 15
+   "events": 12
   },
   "English Premier League": {
    "id": "4328",
@@ -274,7 +274,7 @@
     "games by name": 0,
     "last form": "id"
    },
-   "events": 18
+   "events": 15
   },
   "UAE Pro League": {
    "id": "4678",
@@ -432,24 +432,24 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-24",
-     "2026-12-24"
+     "2026-12-25",
+     "2026-12-25"
     ]
    },
    "past": {
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-23",
-     "2026-12-23"
+     "2026-12-24",
+     "2026-12-24"
     ]
    },
    "eventsday": {
-    "games by id": 27,
+    "games by id": 30,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 25
+   "events": 28
   },
   "NFL": {
    "id": "4391",

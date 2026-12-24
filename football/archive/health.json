@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:33:17Z",
+ "updated": "2026-12-24T18:10:46Z",
  "events": 29200,
  "new": 0,
  "updated_events": 0,
@@ -8,10 +8,10 @@
  "seasons": 110,
  "teams": 839,
  "pairs": 6169,
- "bytes": 17304114,
- "seconds": 1.24,
+ "bytes": 17302986,
+ "seconds": 0.93,
  "problems": [],
- "last_live": "2026-12-24T02:25:11Z",
+ "last_live": "2026-12-24T16:37:44Z",
  "live_requests": 4,
  "backfill": {
   "games": 12866,
@@ -28,8 +28,8 @@
   "4339": {
    "name": "Turkish Super Lig",
    "last_result": "2026-12-21T17:00:00Z",
-   "games_10d": 10,
-   "results_10d": 10,
+   "games_10d": 9,
+   "results_10d": 9,
    "without_result": 0
   },
   "4480": {
@@ -49,8 +49,8 @@
   "4829": {
    "name": "Egyptian Premier League",
    "last_result": "2026-12-23T18:00:00Z",
-   "games_10d": 17,
-   "results_10d": 17,
+   "games_10d": 13,
+   "results_10d": 13,
    "without_result": 0
   },
   "5649": {
@@ -70,14 +70,14 @@
   "4678": {
    "name": "UAE Pro League",
    "last_result": "2026-12-23T15:35:00Z",
-   "games_10d": 3,
+   "games_10d": 4,
    "results_10d": 3,
    "without_result": 0
   },
   "5056": {
    "name": "Iraqi Premier League",
    "last_result": "2027-05-21T15:30:00Z",
-   "games_10d": 0,
+   "games_10d": 1,
    "results_10d": 0,
    "without_result": 0
   },
@@ -98,8 +98,8 @@
   "5627": {
    "name": "Saudi First Division League",
    "last_result": "2026-12-23T14:35:00Z",
-   "games_10d": 18,
-   "results_10d": 18,
+   "games_10d": 16,
+   "results_10d": 16,
    "without_result": 0
   },
   "4328": {
@@ -119,8 +119,8 @@
   "4332": {
    "name": "Italian Serie A",
    "last_result": "2026-12-20T19:45:00Z",
-   "games_10d": 12,
-   "results_10d": 12,
+   "games_10d": 11,
+   "results_10d": 11,
    "without_result": 0
   },
   "4331": {

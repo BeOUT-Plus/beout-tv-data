@@ -1,5 +1,5 @@
 {
- "requests": 252,
+ "requests": 237,
  "leagues": {
   "Saudi-Arabian Pro League": {
    "id": "4668",
@@ -20,11 +20,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 3,
+    "games by id": 0,
     "games by name": 0,
-    "last form": "id"
+    "last form": "name"
    },
-   "events": 0
+   "events": 1
   },
   "Saudi First Division League": {
    "id": "5627",
@@ -45,7 +45,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 15,
+    "games by id": 12,
     "games by name": 0,
     "last form": "id"
    },
@@ -195,11 +195,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 9,
+    "games by id": 0,
     "games by name": 0,
-    "last form": "id"
+    "last form": "name"
    },
-   "events": 9
+   "events": 1
   },
   "Dutch Eredivisie": {
    "id": "4337",
@@ -232,8 +232,8 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2027-01-17",
-     "2027-01-17"
+     "2027-01-15",
+     "2027-01-15"
     ]
    },
    "past": {
@@ -257,20 +257,20 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-24",
-     "2026-12-24"
+     "2026-12-27",
+     "2026-12-27"
     ]
    },
    "past": {
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-23",
-     "2026-12-23"
+     "2026-12-24",
+     "2026-12-24"
     ]
    },
    "eventsday": {
-    "games by id": 18,
+    "games by id": 15,
     "games by name": 0,
     "last form": "id"
    },
@@ -282,16 +282,16 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-24",
-     "2026-12-24"
+     "2026-12-25",
+     "2026-12-25"
     ]
    },
    "past": {
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-23",
-     "2026-12-23"
+     "2026-12-24",
+     "2026-12-24"
     ]
    },
    "eventsday": {
@@ -332,16 +332,16 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-24",
-     "2026-12-24"
+     "2026-12-25",
+     "2026-12-25"
     ]
    },
    "past": {
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-13",
-     "2026-12-13"
+     "2026-12-24",
+     "2026-12-24"
     ]
    },
    "eventsday": {
@@ -445,11 +445,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 30,
+    "games by id": 27,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 28
+   "events": 25
   },
   "NFL": {
    "id": "4391",
@@ -470,7 +470,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 11,
+    "games by id": 10,
     "games by name": 0,
     "last form": "id"
    },

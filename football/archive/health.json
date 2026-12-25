@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:10:46Z",
+ "updated": "2026-12-25T00:57:03Z",
  "events": 29200,
  "new": 0,
  "updated_events": 0,
@@ -8,8 +8,8 @@
  "seasons": 110,
  "teams": 839,
  "pairs": 6169,
- "bytes": 17302986,
- "seconds": 0.93,
+ "bytes": 17302766,
+ "seconds": 1.04,
  "problems": [],
  "last_live": "2026-12-24T16:37:44Z",
  "live_requests": 4,
@@ -48,9 +48,9 @@
   },
   "4829": {
    "name": "Egyptian Premier League",
-   "last_result": "2026-12-23T18:00:00Z",
-   "games_10d": 13,
-   "results_10d": 13,
+   "last_result": "2026-12-24T15:00:00Z",
+   "games_10d": 16,
+   "results_10d": 14,
    "without_result": 0
   },
   "5649": {
@@ -69,22 +69,22 @@
   },
   "4678": {
    "name": "UAE Pro League",
-   "last_result": "2026-12-23T15:35:00Z",
-   "games_10d": 4,
-   "results_10d": 3,
+   "last_result": "2026-12-24T15:35:00Z",
+   "games_10d": 5,
+   "results_10d": 5,
    "without_result": 0
   },
   "5056": {
    "name": "Iraqi Premier League",
    "last_result": "2027-05-21T15:30:00Z",
-   "games_10d": 1,
-   "results_10d": 0,
+   "games_10d": 3,
+   "results_10d": 2,
    "without_result": 0
   },
   "4520": {
    "name": "Moroccan Championship",
    "last_result": "2026-12-23T20:00:00Z",
-   "games_10d": 7,
+   "games_10d": 8,
    "results_10d": 7,
    "without_result": 0
   },
@@ -105,22 +105,22 @@
   "4328": {
    "name": "English Premier League",
    "last_result": "2026-12-21T20:00:00Z",
-   "games_10d": 11,
-   "results_10d": 11,
+   "games_10d": 10,
+   "results_10d": 10,
    "without_result": 0
   },
   "4335": {
    "name": "Spanish La Liga",
    "last_result": "2026-12-21T20:00:00Z",
-   "games_10d": 11,
-   "results_10d": 11,
+   "games_10d": 10,
+   "results_10d": 10,
    "without_result": 0
   },
   "4332": {
    "name": "Italian Serie A",
    "last_result": "2026-12-20T19:45:00Z",
-   "games_10d": 11,
-   "results_10d": 11,
+   "games_10d": 10,
+   "results_10d": 10,
    "without_result": 0
   },
   "4331": {
@@ -140,8 +140,8 @@
   "4344": {
    "name": "Portuguese Primeira Liga",
    "last_result": "2026-12-22T20:45:00Z",
-   "games_10d": 10,
-   "results_10d": 10,
+   "games_10d": 9,
+   "results_10d": 9,
    "without_result": 0
   },
   "4337": {

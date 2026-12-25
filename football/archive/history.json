@@ -41,7 +41,7 @@
    "teams": 20
   },
   "2026-2027": {
-   "at": "2026-12-24T07:29:36Z",
+   "at": "2026-12-25T07:43:17Z",
    "complete": false,
    "current": true,
    "expected": 380,
@@ -93,7 +93,7 @@
    "teams": 19
   },
   "2026-2027": {
-   "at": "2026-12-24T07:29:48Z",
+   "at": "2026-12-25T07:43:31Z",
    "complete": false,
    "current": true,
    "expected": 306,
@@ -145,7 +145,7 @@
    "teams": 20
   },
   "2026-2027": {
-   "at": "2026-12-24T07:29:36Z",
+   "at": "2026-12-25T07:43:24Z",
    "complete": false,
    "current": true,
    "expected": 380,
@@ -197,7 +197,7 @@
    "teams": 21
   },
   "2026-2027": {
-   "at": "2026-12-24T07:29:52Z",
+   "at": "2026-12-25T07:43:39Z",
    "complete": false,
    "current": true,
    "expected": 306,
@@ -249,7 +249,7 @@
    "teams": 20
   },
   "2026-2027": {
-   "at": "2026-12-24T07:29:34Z",
+   "at": "2026-12-25T07:43:27Z",
    "complete": false,
    "current": true,
    "expected": 380,
@@ -301,7 +301,7 @@
    "teams": 24
   },
   "2026-2027": {
-   "at": "2026-12-24T07:30:02Z",
+   "at": "2026-12-25T07:43:46Z",
    "complete": false,
    "current": true,
    "expected": 306,
@@ -353,7 +353,7 @@
    "teams": 18
   },
   "2026-2027": {
-   "at": "2026-12-24T07:28:33Z",
+   "at": "2026-12-25T07:42:20Z",
    "complete": false,
    "current": true,
    "expected": 306,
@@ -405,7 +405,7 @@
    "teams": 19
   },
   "2026-2027": {
-   "at": "2026-12-24T07:29:53Z",
+   "at": "2026-12-25T07:43:46Z",
    "complete": false,
    "current": true,
    "expected": 306,
@@ -457,7 +457,7 @@
    "teams": 30
   },
   "2026": {
-   "at": "2026-12-24T07:29:17Z",
+   "at": "2026-12-25T07:43:09Z",
    "complete": false,
    "current": true,
    "expected": null,
@@ -519,7 +519,7 @@
    "teams": 82
   },
   "2026-2027": {
-   "at": "2026-12-24T07:28:30Z",
+   "at": "2026-12-25T07:42:20Z",
    "complete": false,
    "current": true,
    "expected": null,
@@ -571,12 +571,12 @@
    "teams": 18
   },
   "2026-2027": {
-   "at": "2026-12-24T07:29:19Z",
+   "at": "2026-12-25T07:42:59Z",
    "complete": false,
    "current": true,
    "expected": 240,
    "expected_sure": false,
-   "finished": 79,
+   "finished": 80,
    "games": 92,
    "teams": 16
   }
@@ -623,7 +623,7 @@
    "teams": 13
   },
   "2026-2027": {
-   "at": "2026-12-24T07:29:00Z",
+   "at": "2026-12-25T07:42:45Z",
    "complete": false,
    "current": true,
    "expected": 132,
@@ -675,7 +675,7 @@
    "teams": 18
   },
   "2026-2027": {
-   "at": "2026-12-24T07:28:31Z",
+   "at": "2026-12-25T07:42:17Z",
    "complete": false,
    "current": true,
    "expected": 306,
@@ -727,12 +727,12 @@
    "teams": 14
   },
   "2026-2027": {
-   "at": "2026-12-24T07:29:01Z",
+   "at": "2026-12-25T07:42:53Z",
    "complete": false,
    "current": true,
    "expected": 182,
    "expected_sure": false,
-   "finished": 74,
+   "finished": 76,
    "games": 119,
    "teams": 14
   }
@@ -779,7 +779,7 @@
    "teams": 26
   },
   "2026-2027": {
-   "at": "2026-12-24T07:28:46Z",
+   "at": "2026-12-25T07:42:31Z",
    "complete": false,
    "current": true,
    "expected": null,
@@ -831,12 +831,12 @@
    "teams": 21
   },
   "2026-2027": {
-   "at": "2026-12-24T07:28:49Z",
+   "at": "2026-12-25T07:42:35Z",
    "complete": false,
    "current": true,
    "expected": null,
    "expected_sure": false,
-   "finished": 117,
+   "finished": 120,
    "games": 190,
    "teams": 20
   }
@@ -883,12 +883,12 @@
    "teams": 21
   },
   "2026-2027": {
-   "at": "2026-12-24T07:29:04Z",
+   "at": "2026-12-25T07:42:52Z",
    "complete": false,
    "current": true,
    "expected": 380,
    "expected_sure": false,
-   "finished": 171,
+   "finished": 173,
    "games": 380,
    "teams": 20
   }
@@ -915,7 +915,7 @@
    "teams": 18
   },
   "2026-2027": {
-   "at": "2026-12-24T07:29:21Z",
+   "at": "2026-12-25T07:43:10Z",
    "complete": false,
    "current": true,
    "expected": 306,
@@ -937,7 +937,7 @@
    "teams": 32
   },
   "2025-2026": {
-   "at": "2026-12-24T07:28:48Z",
+   "at": "2026-12-25T07:42:37Z",
    "complete": false,
    "current": true,
    "expected": null,

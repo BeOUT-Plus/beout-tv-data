@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T12:29:14Z",
+ "checked": "2026-12-26T11:55:16Z",
  "rows": [
   {
    "name": "0 Quran Radio, Saudi Arabia",
@@ -20,7 +20,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 54.7,
+    "wall_s": 53.2,
     "err": ""
    },
    "ok": true
@@ -36,7 +36,7 @@
     },
     {
      "status": 200,
-     "url": "http://n13.radiojar.com/8s5u5tpdtwzuv?rj-ttl=5&rj-tok=AAABoq0q4S4A4RrkKm0qB-lFtA",
+     "url": "http://n0c.radiojar.com/8s5u5tpdtwzuv?rj-ttl=5&rj-tok=AAABorIy6acAIb59KopPDa8Lkg",
      "err": ""
     }
    ],
@@ -49,7 +49,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 55.2,
+    "wall_s": 55.0,
     "err": ""
    },
    "ok": true
@@ -73,7 +73,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.9,
+    "wall_s": 44.6,
     "err": ""
    },
    "ok": true
@@ -145,7 +145,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.7,
+    "wall_s": 45.0,
     "err": ""
    },
    "ok": true
@@ -169,7 +169,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.9,
+    "wall_s": 44.7,
     "err": ""
    },
    "ok": true
@@ -193,7 +193,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.7,
+    "wall_s": 45.0,
     "err": ""
    },
    "ok": true
@@ -241,7 +241,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.8,
+    "wall_s": 45.1,
     "err": ""
    },
    "ok": true
@@ -265,7 +265,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.7,
+    "wall_s": 44.8,
     "err": ""
    },
    "ok": true
@@ -299,24 +299,24 @@
    "url": "https://serverkw.quran-uni.com:8152/",
    "hops": [
     {
-     "status": 200,
+     "status": null,
      "url": "https://serverkw.quran-uni.com:8152/",
-     "err": ""
+     "err": "curl: (28) Connection timed out after 10002 milliseconds"
     }
    ],
    "cleartext_blocked": [],
    "probe": {
-    "audio": true,
-    "codec": "mp3",
-    "rate": "44100",
-    "err": ""
+    "audio": false,
+    "codec": null,
+    "rate": null,
+    "err": "[tcp @ 0x562316539900] Connection to tcp://serverkw.quran-uni.com:8152 failed: Connection timed out\nhttps://serverkw.quran-uni.com:8152/: Connection timed out"
    },
    "play": {
-    "ok": true,
-    "wall_s": 53.4,
-    "err": ""
+    "ok": false,
+    "wall_s": 0,
+    "err": "no audio stream"
    },
-   "ok": true
+   "ok": false
   },
   {
    "name": "candidate",
@@ -329,7 +329,7 @@
     },
     {
      "status": 200,
-     "url": "http://n08.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABoq01W4IAZLm8_l8MF9fNMg",
+     "url": "http://n03.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABorI8oCIA_90eptKhD9p6hA",
      "err": ""
     }
    ],
@@ -342,7 +342,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 54.9,
+    "wall_s": 54.4,
     "err": ""
    },
    "ok": true
@@ -366,7 +366,7 @@
    },
    "play": {
     "ok": false,
-    "wall_s": 0.3,
+    "wall_s": 0.2,
     "err": ""
    },
    "ok": false
@@ -390,7 +390,7 @@
    },
    "play": {
     "ok": false,
-    "wall_s": 0.3,
+    "wall_s": 0.2,
     "err": ""
    },
    "ok": false
@@ -414,7 +414,7 @@
    },
    "play": {
     "ok": false,
-    "wall_s": 1.1,
+    "wall_s": 0.8,
     "err": ""
    },
    "ok": false

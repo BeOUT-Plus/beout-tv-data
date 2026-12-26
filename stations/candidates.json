@@ -1,25 +1,14 @@
 {
  "radios": [
   {
-   "name": "Awwab Classic Quran Radio Cairo - أوّاب زمان - القرآن الكريم - القاهرة",
-   "url": "https://awwabradio.com/cairo-z",
-   "url_resolved": "https://awwabradio.com/cairo-z",
-   "homepage": "https://awwabradio.com/city/cairo/",
-   "codec": "MP3",
-   "bitrate": 0,
-   "lastcheckok": 1,
-   "votes": 3,
-   "cc": "EG"
-  },
-  {
-   "name": "Awwab Quran Radio Cairo - إذاعة أوّاب - القرآن الكريم - القاهرة",
+   "name": "Awwab Quran Radio Cairo - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - القاهرة",
    "url": "https://awwabradio.com/cairo",
    "url_resolved": "https://awwabradio.com/cairo",
    "homepage": "https://awwabradio.com/city/cairo/",
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 1,
+   "votes": 5,
    "cc": "EG"
   },
   {
@@ -41,7 +30,18 @@
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 11,
+   "votes": 17,
+   "cc": "EG"
+  },
+  {
+   "name": "أوّاب زمان القاهرة - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Cairo",
+   "url": "https://awwabradio.com/cairo-z",
+   "url_resolved": "https://awwabradio.com/cairo-z",
+   "homepage": "https://awwabradio.com/?ch=classic",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 5,
    "cc": "EG"
   },
   {
@@ -52,7 +52,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 8,
+   "votes": 12,
    "cc": "EG"
   },
   {
@@ -63,7 +63,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 8,
+   "votes": 13,
    "cc": "EG"
   },
   {
@@ -74,7 +74,7 @@
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 62,
+   "votes": 82,
    "cc": "EG"
   },
   {
@@ -85,7 +85,7 @@
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 84,
+   "votes": 110,
    "cc": "EG"
   },
   {
@@ -96,18 +96,18 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 0,
+   "votes": 1,
    "cc": "KW"
   },
   {
-   "name": "Awwab Quran Radio Kuwait - إذاعة أوّاب - القرآن الكريم - الكويت",
+   "name": "Awwab Quran Radio Kuwait - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - الكويت",
    "url": "https://awwabradio.com/kuwait",
    "url_resolved": "https://awwabradio.com/kuwait",
    "homepage": "https://awwabradio.com/city/kuwait/",
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 0,
+   "votes": 1,
    "cc": "KW"
   },
   {
@@ -118,7 +118,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 0,
+   "votes": 1,
    "cc": "KW"
   },
   {
@@ -140,7 +140,7 @@
    "codec": "AAC",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 17,
+   "votes": 21,
    "cc": "KW"
   },
   {
@@ -151,7 +151,7 @@
    "codec": "AAC+",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 10,
+   "votes": 12,
    "cc": "KW"
   },
   {
@@ -162,7 +162,7 @@
    "codec": "AAC+",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 7,
+   "votes": 9,
    "cc": "KW"
   },
   {
@@ -173,7 +173,7 @@
    "codec": "AAC+",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 5,
+   "votes": 6,
    "cc": "KW"
   },
   {
@@ -184,7 +184,7 @@
    "codec": "AAC+",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 7,
+   "votes": 9,
    "cc": "KW"
   },
   {
@@ -195,7 +195,7 @@
    "codec": "AAC+",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 1,
+   "votes": 2,
    "cc": "KW"
   },
   {
@@ -206,7 +206,7 @@
    "codec": "AAC",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 13,
+   "votes": 15,
    "cc": "KW"
   },
   {
@@ -217,7 +217,7 @@
    "codec": "AAC+",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 11,
+   "votes": 13,
    "cc": "KW"
   },
   {
@@ -228,7 +228,7 @@
    "codec": "AAC+",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 9,
+   "votes": 13,
    "cc": "KW"
   },
   {
@@ -239,7 +239,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 5,
+   "votes": 6,
    "cc": "KW"
   },
   {
@@ -250,7 +250,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 3,
+   "votes": 4,
    "cc": "KW"
   },
   {
@@ -261,7 +261,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 1,
+   "votes": 2,
    "cc": "KW"
   },
   {
@@ -272,7 +272,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 5,
+   "votes": 7,
    "cc": "KW"
   },
   {
@@ -283,7 +283,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 5,
+   "votes": 6,
    "cc": "KW"
   },
   {
@@ -294,7 +294,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 2,
+   "votes": 3,
    "cc": "KW"
   },
   {
@@ -305,7 +305,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 3,
+   "votes": 4,
    "cc": "KW"
   },
   {
@@ -316,7 +316,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 0,
+   "votes": 1,
    "cc": "KW"
   },
   {
@@ -327,7 +327,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 2,
+   "votes": 3,
    "cc": "KW"
   },
   {
@@ -338,7 +338,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 2,
+   "votes": 3,
    "cc": "KW"
   },
   {
@@ -349,7 +349,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 2,
+   "votes": 3,
    "cc": "KW"
   },
   {
@@ -360,7 +360,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 4,
+   "votes": 5,
    "cc": "KW"
   },
   {
@@ -371,7 +371,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 0,
+   "votes": 1,
    "cc": "KW"
   },
   {
@@ -382,7 +382,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 4,
+   "votes": 5,
    "cc": "KW"
   },
   {
@@ -393,7 +393,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 2,
+   "votes": 3,
    "cc": "KW"
   },
   {
@@ -404,7 +404,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 4,
+   "votes": 5,
    "cc": "KW"
   },
   {
@@ -415,7 +415,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 1,
+   "votes": 2,
    "cc": "KW"
   },
   {
@@ -426,7 +426,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 2,
+   "votes": 3,
    "cc": "KW"
   },
   {
@@ -437,7 +437,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 7,
+   "votes": 10,
    "cc": "KW"
   },
   {
@@ -448,7 +448,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 1,
+   "votes": 2,
    "cc": "KW"
   },
   {
@@ -459,7 +459,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 1,
+   "votes": 2,
    "cc": "KW"
   },
   {
@@ -470,7 +470,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 2,
+   "votes": 3,
    "cc": "KW"
   },
   {
@@ -481,7 +481,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 1,
+   "votes": 2,
    "cc": "KW"
   },
   {
@@ -492,7 +492,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 2,
+   "votes": 3,
    "cc": "KW"
   },
   {
@@ -503,7 +503,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 3,
+   "votes": 4,
    "cc": "KW"
   },
   {
@@ -514,7 +514,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 1,
+   "votes": 2,
    "cc": "KW"
   },
   {
@@ -525,18 +525,18 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 6,
+   "votes": 8,
    "cc": "KW"
   },
   {
-   "name": "Awwab Quran Radio Makkah - إذاعة أوّاب - القرآن الكريم - مكة المكرمة",
+   "name": "Awwab Quran Radio Makkah - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - مكة المكرمة",
    "url": "https://awwabradio.com/makkah",
    "url_resolved": "https://awwabradio.com/makkah",
    "homepage": "https://awwabradio.com/city/makkah/",
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 1,
+   "votes": 2,
    "cc": "SA"
   },
   {
@@ -547,7 +547,7 @@
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 2,
+   "votes": 9,
    "cc": "SA"
   },
   {
@@ -558,7 +558,7 @@
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 7,
+   "votes": 9,
    "cc": "SA"
   },
   {
@@ -569,7 +569,7 @@
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 6,
+   "votes": 13,
    "cc": "SA"
   }
  ],

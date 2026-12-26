@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-26T00:48:36Z",
- "events": 29062,
+ "updated": "2026-12-26T09:15:18Z",
+ "events": 29213,
  "new": 0,
- "updated_events": 4,
+ "updated_events": 0,
  "pruned": 0,
  "leagues": 32,
  "seasons": 110,
  "teams": 838,
- "pairs": 6190,
+ "pairs": 6194,
  "ahead": 0,
  "stopped": [
   "2578794"
  ],
- "bytes": 19643080,
- "seconds": 2.33,
+ "bytes": 19688829,
+ "seconds": 1.62,
  "problems": [],
- "last_live": "2026-12-25T21:30:01Z",
- "live_requests": 4,
+ "last_live": "2026-12-26T01:42:31Z",
+ "live_requests": 3,
  "backfill": {
   "games": 12866,
   "names_not_found": 2

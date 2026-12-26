@@ -1,5 +1,5 @@
 {
- "requests": 257,
+ "requests": 237,
  "leagues": {
   "Saudi-Arabian Pro League": {
    "id": "4668",
@@ -65,8 +65,8 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-21",
-     "2026-12-21"
+     "2026-12-26",
+     "2026-12-26"
     ]
    },
    "eventsday": {
@@ -95,11 +95,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 3,
+    "games by id": 0,
     "games by name": 0,
-    "last form": "id"
+    "last form": "name"
    },
-   "events": 0
+   "events": 1
   },
   "Italian Serie A": {
    "id": "4332",
@@ -120,11 +120,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 3,
+    "games by id": 0,
     "games by name": 0,
-    "last form": "id"
+    "last form": "name"
    },
-   "events": 0
+   "events": 1
   },
   "German Bundesliga": {
    "id": "4331",
@@ -195,11 +195,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 0,
+    "games by id": 8,
     "games by name": 0,
-    "last form": "name"
+    "last form": "id"
    },
-   "events": 1
+   "events": 7
   },
   "Dutch Eredivisie": {
    "id": "4337",
@@ -270,7 +270,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 11,
+    "games by id": 8,
     "games by name": 0,
     "last form": "id"
    },
@@ -295,11 +295,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 13,
+    "games by id": 11,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 8
+   "events": 9
   },
   "Qatar Stars League": {
    "id": "4663",
@@ -340,12 +340,12 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-25",
-     "2026-12-25"
+     "2026-12-26",
+     "2026-12-26"
     ]
    },
    "eventsday": {
-    "games by id": 15,
+    "games by id": 12,
     "games by name": 0,
     "last form": "id"
    },
@@ -370,9 +370,9 @@
     ]
    },
    "eventsday": {
-    "games by id": 0,
+    "games by id": 1,
     "games by name": 0,
-    "last form": "name"
+    "last form": "id"
    },
    "events": 1
   },
@@ -445,7 +445,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 30,
+    "games by id": 27,
     "games by name": 0,
     "last form": "id"
    },
@@ -474,7 +474,7 @@
     "games by name": 0,
     "last form": "id"
    },
-   "events": 11
+   "events": 10
   }
  },
  "problems": []

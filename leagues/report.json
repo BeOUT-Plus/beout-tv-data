@@ -1,5 +1,5 @@
 {
- "requests": 237,
+ "requests": 257,
  "leagues": {
   "Saudi-Arabian Pro League": {
    "id": "4668",
@@ -70,11 +70,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 13,
+    "games by id": 16,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 13
+   "events": 14
   },
   "Spanish La Liga": {
    "id": "4335",
@@ -95,7 +95,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 0,
+    "games by id": 3,
     "games by name": 0,
     "last form": "id"
    },
@@ -120,7 +120,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 0,
+    "games by id": 3,
     "games by name": 0,
     "last form": "id"
    },
@@ -170,7 +170,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 0,
+    "games by id": 3,
     "games by name": 0,
     "last form": "id"
    },
@@ -270,11 +270,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 12,
+    "games by id": 11,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 12
+   "events": 8
   },
   "UAE Pro League": {
    "id": "4678",
@@ -295,11 +295,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 10,
+    "games by id": 13,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 10
+   "events": 8
   },
   "Qatar Stars League": {
    "id": "4663",
@@ -349,7 +349,7 @@
     "games by name": 0,
     "last form": "id"
    },
-   "events": 15
+   "events": 12
   },
   "AFC Champions League Elite": {
    "id": "4719",
@@ -432,24 +432,24 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-25",
-     "2026-12-25"
+     "2026-12-26",
+     "2026-12-26"
     ]
    },
    "past": {
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-25",
-     "2026-12-25"
+     "2026-12-26",
+     "2026-12-26"
     ]
    },
    "eventsday": {
-    "games by id": 27,
+    "games by id": 30,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 24
+   "events": 27
   },
   "NFL": {
    "id": "4391",
@@ -457,20 +457,20 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-25",
-     "2026-12-25"
+     "2026-12-26",
+     "2026-12-26"
     ]
    },
    "past": {
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-25",
-     "2026-12-25"
+     "2026-12-26",
+     "2026-12-26"
     ]
    },
    "eventsday": {
-    "games by id": 11,
+    "games by id": 12,
     "games by name": 0,
     "last form": "id"
    },

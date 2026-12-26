@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-25T18:11:14Z",
+ "updated": "2026-12-26T00:48:36Z",
  "events": 29062,
  "new": 0,
- "updated_events": 3,
+ "updated_events": 4,
  "pruned": 0,
  "leagues": 32,
  "seasons": 110,
  "teams": 838,
- "pairs": 6186,
+ "pairs": 6190,
  "ahead": 0,
  "stopped": [
   "2578794"
  ],
- "bytes": 17274822,
- "seconds": 2.39,
+ "bytes": 19643080,
+ "seconds": 2.33,
  "problems": [],
- "last_live": "2026-12-25T16:26:07Z",
- "live_requests": 3,
+ "last_live": "2026-12-25T21:30:01Z",
+ "live_requests": 4,
  "backfill": {
   "games": 12866,
   "names_not_found": 2
@@ -73,23 +73,23 @@
   },
   "4678": {
    "name": "UAE Pro League",
-   "last_result": "2026-12-25T12:50:00Z",
-   "games_10d": 6,
-   "results_10d": 6,
+   "last_result": "2026-12-25T15:35:00Z",
+   "games_10d": 7,
+   "results_10d": 7,
    "without_result": 0
   },
   "5056": {
    "name": "Iraqi Premier League",
-   "last_result": "2026-12-25T13:30:00Z",
-   "games_10d": 6,
-   "results_10d": 5,
+   "last_result": "2026-12-25T15:00:00Z",
+   "games_10d": 7,
+   "results_10d": 6,
    "without_result": 0
   },
   "4520": {
    "name": "Moroccan Championship",
-   "last_result": "2026-12-24T18:00:00Z",
-   "games_10d": 8,
-   "results_10d": 8,
+   "last_result": "2026-12-25T16:00:00Z",
+   "games_10d": 9,
+   "results_10d": 9,
    "without_result": 0
   },
   "4346": {

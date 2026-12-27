@@ -1,22 +1,18 @@
 {
- "updated": "2026-12-27T03:04:21Z",
- "events": 29217,
+ "updated": "2026-12-27T12:18:51Z",
+ "events": 29432,
  "new": 0,
- "updated_events": 2,
+ "updated_events": 1,
  "pruned": 0,
  "leagues": 32,
- "seasons": 110,
+ "seasons": 111,
  "teams": 838,
- "pairs": 6199,
+ "pairs": 6204,
  "ahead": 0,
- "stopped": [
-  "2578794"
- ],
- "bytes": 19697279,
- "seconds": 1.91,
- "problems": [
-  "Iraqi Premier League (5056): 1 games played 2 to 10 days ago have no result"
- ],
+ "stopped": [],
+ "bytes": 19774343,
+ "seconds": 2.79,
+ "problems": [],
  "last_live": "2026-12-27T02:27:24Z",
  "live_requests": 5,
  "backfill": {
@@ -84,8 +80,8 @@
    "name": "Iraqi Premier League",
    "last_result": "2026-12-26T16:30:00Z",
    "games_10d": 10,
-   "results_10d": 9,
-   "without_result": 1
+   "results_10d": 10,
+   "without_result": 0
   },
   "4520": {
    "name": "Moroccan Championship",

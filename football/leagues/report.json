@@ -1,5 +1,5 @@
 {
- "requests": 241,
+ "requests": 261,
  "leagues": {
   "Saudi-Arabian Pro League": {
    "id": "4668",
@@ -70,7 +70,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 16,
+    "games by id": 18,
     "games by name": 0,
     "last form": "id"
    },
@@ -195,7 +195,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 8,
+    "games by id": 10,
     "games by name": 0,
     "last form": "id"
    },
@@ -295,11 +295,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 11,
+    "games by id": 14,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 11
+   "events": 9
   },
   "Qatar Stars League": {
    "id": "4663",
@@ -349,7 +349,7 @@
     "games by name": 0,
     "last form": "id"
    },
-   "events": 12
+   "events": 9
   },
   "AFC Champions League Elite": {
    "id": "4719",
@@ -432,24 +432,24 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-26",
-     "2026-12-26"
+     "2026-12-27",
+     "2026-12-27"
     ]
    },
    "past": {
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-26",
-     "2026-12-26"
+     "2026-12-27",
+     "2026-12-27"
     ]
    },
    "eventsday": {
-    "games by id": 27,
+    "games by id": 30,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 29
+   "events": 31
   },
   "NFL": {
    "id": "4391",
@@ -465,16 +465,16 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-26",
-     "2026-12-26"
+     "2026-12-27",
+     "2026-12-27"
     ]
    },
    "eventsday": {
-    "games by id": 12,
+    "games by id": 15,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 12
+   "events": 11
   }
  },
  "problems": []

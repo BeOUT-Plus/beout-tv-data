@@ -49,7 +49,7 @@
    },
    "2026-2027": {
     "games": 380,
-    "finished": 160,
+    "finished": 167,
     "expected": 380,
     "expected_sure": true,
     "teams": 20,
@@ -59,7 +59,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-26T07:20:37Z"
+    "at": "2026-12-27T07:20:01Z"
    }
   }
  },
@@ -162,7 +162,7 @@
    "errors": {}
   },
   "history-4346": {
-   "thesportsdb": 2,
+   "thesportsdb": 3,
    "wikidata and wikipedia": 0,
    "rate limited (429)": 0,
    "retried": 0,
@@ -310,7 +310,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-26T07:20:51Z"
+    "at": "2026-12-27T07:20:15Z"
    }
   }
  },
@@ -374,7 +374,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-26T07:20:40Z"
+    "at": "2026-12-27T07:20:04Z"
    }
   }
  },
@@ -438,7 +438,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-26T07:20:53Z"
+    "at": "2026-12-27T07:20:16Z"
    }
   }
  },
@@ -502,7 +502,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-26T07:20:38Z"
+    "at": "2026-12-27T07:20:02Z"
    }
   }
  },
@@ -566,7 +566,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-26T07:21:04Z"
+    "at": "2026-12-27T07:20:30Z"
    }
   }
  },
@@ -630,7 +630,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-26T07:19:33Z"
+    "at": "2026-12-27T07:19:07Z"
    }
   }
  },
@@ -694,7 +694,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-26T07:20:56Z"
+    "at": "2026-12-27T07:20:21Z"
    }
   }
  },
@@ -702,17 +702,6 @@
   "name": "American Major League Soccer",
   "key": "paid",
   "seasons": {
-   "2022": {
-    "at": "2026-11-24T11:00:32Z",
-    "complete": true,
-    "current": false,
-    "expected": null,
-    "expected_sure": false,
-    "finished": 489,
-    "games": 489,
-    "teams": 28,
-    "asked": "no (complete before)"
-   },
    "2023": {
     "at": "2026-11-16T20:39:11Z",
     "complete": true,
@@ -756,9 +745,23 @@
      "season": 538,
      "rounds": 0
     },
+    "current": false,
+    "complete": true,
+    "at": "2026-12-27T07:19:46Z"
+   },
+   "2027-2028": {
+    "games": 210,
+    "finished": 0,
+    "expected": null,
+    "expected_sure": false,
+    "teams": 30,
+    "how": {
+     "season": 210,
+     "rounds": 0
+    },
     "current": true,
     "complete": false,
-    "at": "2026-12-26T07:20:24Z"
+    "at": "2026-12-27T07:19:48Z"
    }
   }
  },
@@ -822,7 +825,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-26T07:19:35Z"
+    "at": "2026-12-27T07:19:01Z"
    }
   }
  },
@@ -876,7 +879,7 @@
    },
    "2026-2027": {
     "games": 240,
-    "finished": 81,
+    "finished": 84,
     "expected": 240,
     "expected_sure": false,
     "teams": 16,
@@ -886,7 +889,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-26T07:20:22Z"
+    "at": "2026-12-27T07:19:45Z"
    }
   }
  },
@@ -950,7 +953,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-26T07:20:08Z"
+    "at": "2026-12-27T07:19:31Z"
    }
   }
  },
@@ -1014,7 +1017,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-26T07:19:34Z"
+    "at": "2026-12-27T07:19:02Z"
    }
   }
  },
@@ -1078,7 +1081,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-26T07:20:07Z"
+    "at": "2026-12-27T07:19:32Z"
    }
   }
  },
@@ -1142,7 +1145,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-26T07:19:51Z"
+    "at": "2026-12-27T07:19:17Z"
    }
   }
  },
@@ -1206,7 +1209,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-26T07:19:52Z"
+    "at": "2026-12-27T07:19:17Z"
    }
   }
  },
@@ -1260,7 +1263,7 @@
    },
    "2026-2027": {
     "games": 380,
-    "finished": 177,
+    "finished": 180,
     "expected": 380,
     "expected_sure": false,
     "teams": 20,
@@ -1270,7 +1273,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-26T07:20:09Z"
+    "at": "2026-12-27T07:19:37Z"
    }
   }
  },
@@ -1312,7 +1315,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-26T07:20:25Z"
+    "at": "2026-12-27T07:19:51Z"
    }
   }
  },
@@ -1343,7 +1346,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-26T07:19:51Z"
+    "at": "2026-12-27T07:19:22Z"
    }
   }
  },

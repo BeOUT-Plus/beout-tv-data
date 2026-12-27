@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-27T12:18:51Z",
+ "updated": "2026-12-27T19:21:20Z",
  "events": 29432,
  "new": 0,
- "updated_events": 1,
+ "updated_events": 2,
  "pruned": 0,
  "leagues": 32,
  "seasons": 111,
  "teams": 838,
- "pairs": 6204,
+ "pairs": 6205,
  "ahead": 0,
  "stopped": [],
- "bytes": 19774343,
- "seconds": 2.79,
+ "bytes": 19776420,
+ "seconds": 1.62,
  "problems": [],
- "last_live": "2026-12-27T02:27:24Z",
- "live_requests": 5,
+ "last_live": "2026-12-27T16:30:38Z",
+ "live_requests": 6,
  "backfill": {
   "games": 12866,
   "names_not_found": 2
@@ -23,8 +23,8 @@
   "4668": {
    "name": "Saudi Pro League",
    "last_result": "2026-12-21T17:00:00Z",
-   "games_10d": 6,
-   "results_10d": 6,
+   "games_10d": 4,
+   "results_10d": 4,
    "without_result": 0
   },
   "4339": {
@@ -43,16 +43,16 @@
   },
   "4719": {
    "name": "AFC Champions League Elite",
-   "last_result": "2026-12-08T18:15:00Z",
+   "last_result": "2026-12-27T16:00:00Z",
    "games_10d": 0,
    "results_10d": 0,
    "without_result": 0
   },
   "4829": {
    "name": "Egyptian Premier League",
-   "last_result": "2026-12-24T18:00:00Z",
-   "games_10d": 10,
-   "results_10d": 10,
+   "last_result": "2026-12-27T15:00:00Z",
+   "games_10d": 11,
+   "results_10d": 11,
    "without_result": 0
   },
   "5649": {
@@ -106,9 +106,9 @@
   },
   "4328": {
    "name": "English Premier League",
-   "last_result": "2026-12-26T20:00:00Z",
-   "games_10d": 17,
-   "results_10d": 17,
+   "last_result": "2026-12-27T14:00:00Z",
+   "games_10d": 18,
+   "results_10d": 18,
    "without_result": 0
   },
   "4335": {

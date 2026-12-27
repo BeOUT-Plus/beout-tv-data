@@ -1,5 +1,5 @@
 {
- "requests": 261,
+ "requests": 240,
  "leagues": {
   "Saudi-Arabian Pro League": {
    "id": "4668",
@@ -45,11 +45,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 0,
+    "games by id": 12,
     "games by name": 0,
-    "last form": "name"
+    "last form": "id"
    },
-   "events": 1
+   "events": 11
   },
   "English Premier League": {
    "id": "4328",
@@ -295,11 +295,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 14,
+    "games by id": 0,
     "games by name": 0,
-    "last form": "id"
+    "last form": "name"
    },
-   "events": 9
+   "events": 1
   },
   "Qatar Stars League": {
    "id": "4663",
@@ -345,11 +345,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 12,
+    "games by id": 13,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 9
+   "events": 13
   },
   "AFC Champions League Elite": {
    "id": "4719",
@@ -445,11 +445,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 30,
+    "games by id": 27,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 31
+   "events": 28
   },
   "NFL": {
    "id": "4391",
@@ -470,11 +470,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 15,
+    "games by id": 12,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 11
+   "events": 9
   }
  },
  "problems": []

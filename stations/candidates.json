@@ -1,6 +1,39 @@
 {
  "radios": [
   {
+   "name": "Awwab Quran Radio Alexandria - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - الإسكندرية",
+   "url": "https://awwabradio.com/alexandria",
+   "url_resolved": "https://awwabradio.com/alexandria",
+   "homepage": "https://awwabradio.com/city/alexandria/",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "EG"
+  },
+  {
+   "name": "Awwab Quran Radio Assiut - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - أسيوط",
+   "url": "https://awwabradio.com/assiut",
+   "url_resolved": "https://awwabradio.com/assiut",
+   "homepage": "https://awwabradio.com/city/assiut/",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "EG"
+  },
+  {
+   "name": "Awwab Quran Radio Aswan - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - أسوان",
+   "url": "https://awwabradio.com/aswan",
+   "url_resolved": "https://awwabradio.com/aswan",
+   "homepage": "https://awwabradio.com/city/aswan/",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "EG"
+  },
+  {
    "name": "Awwab Quran Radio Cairo - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - القاهرة",
    "url": "https://awwabradio.com/cairo",
    "url_resolved": "https://awwabradio.com/cairo",
@@ -8,7 +41,95 @@
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 7,
+   "votes": 9,
+   "cc": "EG"
+  },
+  {
+   "name": "Awwab Quran Radio Dakahlia - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - الدقهلية",
+   "url": "https://awwabradio.com/dakahlia",
+   "url_resolved": "https://awwabradio.com/dakahlia",
+   "homepage": "https://awwabradio.com/city/dakahlia/",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "EG"
+  },
+  {
+   "name": "Awwab Quran Radio Gharbia - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - الغربية",
+   "url": "https://awwabradio.com/gharbia",
+   "url_resolved": "https://awwabradio.com/gharbia",
+   "homepage": "https://awwabradio.com/city/gharbia/",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "EG"
+  },
+  {
+   "name": "Awwab Quran Radio Hurghada - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - الغردقة",
+   "url": "https://awwabradio.com/hurghada",
+   "url_resolved": "https://awwabradio.com/hurghada",
+   "homepage": "https://awwabradio.com/city/hurghada/",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "EG"
+  },
+  {
+   "name": "Awwab Quran Radio Ismailia - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - الإسماعيلية",
+   "url": "https://awwabradio.com/ismailia",
+   "url_resolved": "https://awwabradio.com/ismailia",
+   "homepage": "https://awwabradio.com/city/ismailia/",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "EG"
+  },
+  {
+   "name": "Awwab Quran Radio Luxor - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - الأقصر",
+   "url": "https://awwabradio.com/luxor",
+   "url_resolved": "https://awwabradio.com/luxor",
+   "homepage": "https://awwabradio.com/city/luxor/",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "EG"
+  },
+  {
+   "name": "Awwab Quran Radio Minya - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - المنيا",
+   "url": "https://awwabradio.com/minya",
+   "url_resolved": "https://awwabradio.com/minya",
+   "homepage": "https://awwabradio.com/city/minya/",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "EG"
+  },
+  {
+   "name": "Awwab Quran Radio Sharqia - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - الشرقية",
+   "url": "https://awwabradio.com/sharqia",
+   "url_resolved": "https://awwabradio.com/sharqia",
+   "homepage": "https://awwabradio.com/city/sharqia/",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "EG"
+  },
+  {
+   "name": "Awwab Quran Radio Sohag - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - سوهاج",
+   "url": "https://awwabradio.com/sohag",
+   "url_resolved": "https://awwabradio.com/sohag",
+   "homepage": "https://awwabradio.com/city/sohag/",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
    "cc": "EG"
   },
   {
@@ -19,7 +140,7 @@
    "codec": "MP3",
    "bitrate": 32,
    "lastcheckok": 1,
-   "votes": 1,
+   "votes": 2,
    "cc": "EG"
   },
   {
@@ -30,7 +151,106 @@
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 19,
+   "votes": 28,
+   "cc": "EG"
+  },
+  {
+   "name": "أوّاب زمان أسوان - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Aswan",
+   "url": "https://awwabradio.com/aswan-z",
+   "url_resolved": "https://awwabradio.com/aswan-z",
+   "homepage": "https://awwabradio.com/?ch=classic",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "EG"
+  },
+  {
+   "name": "أوّاب زمان أسيوط - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Assiut",
+   "url": "https://awwabradio.com/assiut-z",
+   "url_resolved": "https://awwabradio.com/assiut-z",
+   "homepage": "https://awwabradio.com/?ch=classic",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "EG"
+  },
+  {
+   "name": "أوّاب زمان الأقصر - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Luxor",
+   "url": "https://awwabradio.com/luxor-z",
+   "url_resolved": "https://awwabradio.com/luxor-z",
+   "homepage": "https://awwabradio.com/?ch=classic",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "EG"
+  },
+  {
+   "name": "أوّاب زمان الإسكندرية - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Alexandria",
+   "url": "https://awwabradio.com/alexandria-z",
+   "url_resolved": "https://awwabradio.com/alexandria-z",
+   "homepage": "https://awwabradio.com/?ch=classic",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "EG"
+  },
+  {
+   "name": "أوّاب زمان الإسماعيلية - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Ismailia",
+   "url": "https://awwabradio.com/ismailia-z",
+   "url_resolved": "https://awwabradio.com/ismailia-z",
+   "homepage": "https://awwabradio.com/?ch=classic",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "EG"
+  },
+  {
+   "name": "أوّاب زمان الدقهلية - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Dakahlia",
+   "url": "https://awwabradio.com/dakahlia-z",
+   "url_resolved": "https://awwabradio.com/dakahlia-z",
+   "homepage": "https://awwabradio.com/?ch=classic",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "EG"
+  },
+  {
+   "name": "أوّاب زمان الشرقية - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Sharqia",
+   "url": "https://awwabradio.com/sharqia-z",
+   "url_resolved": "https://awwabradio.com/sharqia-z",
+   "homepage": "https://awwabradio.com/?ch=classic",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "EG"
+  },
+  {
+   "name": "أوّاب زمان الغربية - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Gharbia",
+   "url": "https://awwabradio.com/gharbia-z",
+   "url_resolved": "https://awwabradio.com/gharbia-z",
+   "homepage": "https://awwabradio.com/?ch=classic",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "EG"
+  },
+  {
+   "name": "أوّاب زمان الغردقة - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Hurghada",
+   "url": "https://awwabradio.com/hurghada-z",
+   "url_resolved": "https://awwabradio.com/hurghada-z",
+   "homepage": "https://awwabradio.com/?ch=classic",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
    "cc": "EG"
   },
   {
@@ -41,7 +261,29 @@
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 14,
+   "votes": 21,
+   "cc": "EG"
+  },
+  {
+   "name": "أوّاب زمان المنيا - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Minya",
+   "url": "https://awwabradio.com/minya-z",
+   "url_resolved": "https://awwabradio.com/minya-z",
+   "homepage": "https://awwabradio.com/?ch=classic",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "EG"
+  },
+  {
+   "name": "أوّاب زمان سوهاج - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Sohag",
+   "url": "https://awwabradio.com/sohag-z",
+   "url_resolved": "https://awwabradio.com/sohag-z",
+   "homepage": "https://awwabradio.com/?ch=classic",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
    "cc": "EG"
   },
   {
@@ -52,7 +294,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 12,
+   "votes": 14,
    "cc": "EG"
   },
   {
@@ -63,7 +305,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 15,
+   "votes": 17,
    "cc": "EG"
   },
   {
@@ -74,7 +316,7 @@
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 99,
+   "votes": 118,
    "cc": "EG"
   },
   {
@@ -85,7 +327,7 @@
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 132,
+   "votes": 149,
    "cc": "EG"
   },
   {
@@ -140,7 +382,7 @@
    "codec": "AAC",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 22,
+   "votes": 31,
    "cc": "KW"
   },
   {
@@ -151,7 +393,7 @@
    "codec": "AAC+",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 12,
+   "votes": 19,
    "cc": "KW"
   },
   {
@@ -162,7 +404,7 @@
    "codec": "AAC+",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 9,
+   "votes": 10,
    "cc": "KW"
   },
   {
@@ -184,7 +426,7 @@
    "codec": "AAC+",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 10,
+   "votes": 14,
    "cc": "KW"
   },
   {
@@ -195,7 +437,7 @@
    "codec": "AAC+",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 2,
+   "votes": 5,
    "cc": "KW"
   },
   {
@@ -206,7 +448,7 @@
    "codec": "AAC",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 15,
+   "votes": 20,
    "cc": "KW"
   },
   {
@@ -217,7 +459,7 @@
    "codec": "AAC+",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 13,
+   "votes": 18,
    "cc": "KW"
   },
   {
@@ -228,7 +470,7 @@
    "codec": "AAC+",
    "bitrate": 64,
    "lastcheckok": 1,
-   "votes": 14,
+   "votes": 20,
    "cc": "KW"
   },
   {
@@ -239,7 +481,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 6,
+   "votes": 7,
    "cc": "KW"
   },
   {
@@ -250,7 +492,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 4,
+   "votes": 8,
    "cc": "KW"
   },
   {
@@ -261,7 +503,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 2,
+   "votes": 3,
    "cc": "KW"
   },
   {
@@ -272,7 +514,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 7,
+   "votes": 9,
    "cc": "KW"
   },
   {
@@ -283,7 +525,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 6,
+   "votes": 7,
    "cc": "KW"
   },
   {
@@ -294,7 +536,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 3,
+   "votes": 4,
    "cc": "KW"
   },
   {
@@ -305,7 +547,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 4,
+   "votes": 5,
    "cc": "KW"
   },
   {
@@ -316,7 +558,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 1,
+   "votes": 2,
    "cc": "KW"
   },
   {
@@ -327,7 +569,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 3,
+   "votes": 4,
    "cc": "KW"
   },
   {
@@ -338,7 +580,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 3,
+   "votes": 4,
    "cc": "KW"
   },
   {
@@ -349,7 +591,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 3,
+   "votes": 4,
    "cc": "KW"
   },
   {
@@ -360,7 +602,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 5,
+   "votes": 6,
    "cc": "KW"
   },
   {
@@ -371,7 +613,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 1,
+   "votes": 2,
    "cc": "KW"
   },
   {
@@ -382,7 +624,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 5,
+   "votes": 6,
    "cc": "KW"
   },
   {
@@ -415,7 +657,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 2,
+   "votes": 3,
    "cc": "KW"
   },
   {
@@ -426,7 +668,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 3,
+   "votes": 4,
    "cc": "KW"
   },
   {
@@ -437,7 +679,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 11,
+   "votes": 13,
    "cc": "KW"
   },
   {
@@ -448,7 +690,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 2,
+   "votes": 3,
    "cc": "KW"
   },
   {
@@ -459,7 +701,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 2,
+   "votes": 3,
    "cc": "KW"
   },
   {
@@ -470,7 +712,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 3,
+   "votes": 4,
    "cc": "KW"
   },
   {
@@ -492,7 +734,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 3,
+   "votes": 4,
    "cc": "KW"
   },
   {
@@ -503,7 +745,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 4,
+   "votes": 5,
    "cc": "KW"
   },
   {
@@ -514,7 +756,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 2,
+   "votes": 3,
    "cc": "KW"
   },
   {
@@ -525,7 +767,7 @@
    "codec": "MP3",
    "bitrate": 128,
    "lastcheckok": 1,
-   "votes": 9,
+   "votes": 11,
    "cc": "KW"
   },
   {
@@ -536,7 +778,7 @@
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 4,
+   "votes": 6,
    "cc": "SA"
   },
   {
@@ -558,7 +800,62 @@
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 14,
+   "votes": 16,
+   "cc": "SA"
+  },
+  {
+   "name": "Awwab Quran Radio Abha - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - أبها",
+   "url": "https://awwabradio.com/abha",
+   "url_resolved": "https://awwabradio.com/abha",
+   "homepage": "https://awwabradio.com/city/abha/",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "SA"
+  },
+  {
+   "name": "Awwab Quran Radio Dammam - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - الدمام",
+   "url": "https://awwabradio.com/dammam",
+   "url_resolved": "https://awwabradio.com/dammam",
+   "homepage": "https://awwabradio.com/city/dammam/",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "SA"
+  },
+  {
+   "name": "Awwab Quran Radio Jeddah - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - جدة",
+   "url": "https://awwabradio.com/jeddah",
+   "url_resolved": "https://awwabradio.com/jeddah",
+   "homepage": "https://awwabradio.com/city/jeddah/",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "SA"
+  },
+  {
+   "name": "Awwab Quran Radio Madinah - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - المدينة المنورة",
+   "url": "https://awwabradio.com/madinah",
+   "url_resolved": "https://awwabradio.com/madinah",
+   "homepage": "https://awwabradio.com/city/madinah/",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "SA"
+  },
+  {
+   "name": "Awwab Quran Radio Riyadh - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - الرياض",
+   "url": "https://awwabradio.com/riyadh",
+   "url_resolved": "https://awwabradio.com/riyadh",
+   "homepage": "https://awwabradio.com/city/riyadh/",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
    "cc": "SA"
   },
   {
@@ -569,7 +866,62 @@
    "codec": "MP3",
    "bitrate": 0,
    "lastcheckok": 1,
-   "votes": 16,
+   "votes": 21,
+   "cc": "SA"
+  },
+  {
+   "name": "أوّاب زمان أبها - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Abha",
+   "url": "https://awwabradio.com/abha-z",
+   "url_resolved": "https://awwabradio.com/abha-z",
+   "homepage": "https://awwabradio.com/?ch=classic",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "SA"
+  },
+  {
+   "name": "أوّاب زمان الدمام - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Dammam",
+   "url": "https://awwabradio.com/dammam-z",
+   "url_resolved": "https://awwabradio.com/dammam-z",
+   "homepage": "https://awwabradio.com/?ch=classic",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "SA"
+  },
+  {
+   "name": "أوّاب زمان الرياض - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Riyadh",
+   "url": "https://awwabradio.com/riyadh-z",
+   "url_resolved": "https://awwabradio.com/riyadh-z",
+   "homepage": "https://awwabradio.com/?ch=classic",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "SA"
+  },
+  {
+   "name": "أوّاب زمان المدينة المنورة - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Madinah",
+   "url": "https://awwabradio.com/madinah-z",
+   "url_resolved": "https://awwabradio.com/madinah-z",
+   "homepage": "https://awwabradio.com/?ch=classic",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
+   "cc": "SA"
+  },
+  {
+   "name": "أوّاب زمان جدة - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Jeddah",
+   "url": "https://awwabradio.com/jeddah-z",
+   "url_resolved": "https://awwabradio.com/jeddah-z",
+   "homepage": "https://awwabradio.com/?ch=classic",
+   "codec": "MP3",
+   "bitrate": 0,
+   "lastcheckok": 1,
+   "votes": 0,
    "cc": "SA"
   }
  ],

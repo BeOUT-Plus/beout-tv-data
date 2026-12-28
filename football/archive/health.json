@@ -1,21 +1,20 @@
 {
- "updated": "2026-12-28T01:15:44Z",
- "events": 29437,
+ "updated": "2026-12-28T10:32:47Z",
+ "events": 29442,
  "new": 0,
- "updated_events": 1,
+ "updated_events": 0,
  "pruned": 0,
  "leagues": 32,
  "seasons": 111,
  "teams": 838,
- "pairs": 6211,
+ "pairs": 6218,
  "ahead": 0,
  "stopped": [],
- "bytes": 19782832,
- "seconds": 2.44,
+ "bytes": 19787371,
+ "seconds": 1.31,
  "problems": [],
  "last_live": "2026-12-28T01:15:27Z",
  "live_requests": 6,
- "live_games": 6,
  "backfill": {
   "games": 12866,
   "names_not_found": 2
@@ -52,7 +51,7 @@
   "4829": {
    "name": "Egyptian Premier League",
    "last_result": "2026-12-27T18:00:00Z",
-   "games_10d": 13,
+   "games_10d": 12,
    "results_10d": 12,
    "without_result": 0
   },

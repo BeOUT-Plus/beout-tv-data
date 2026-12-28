@@ -49,7 +49,7 @@
    },
    "2026-2027": {
     "games": 380,
-    "finished": 167,
+    "finished": 170,
     "expected": 380,
     "expected_sure": true,
     "teams": 20,
@@ -59,7 +59,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-27T07:20:01Z"
+    "at": "2026-12-28T08:15:13Z"
    }
   }
  },
@@ -162,7 +162,7 @@
    "errors": {}
   },
   "history-4346": {
-   "thesportsdb": 3,
+   "thesportsdb": 2,
    "wikidata and wikipedia": 0,
    "rate limited (429)": 0,
    "retried": 0,
@@ -310,7 +310,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-27T07:20:15Z"
+    "at": "2026-12-28T08:15:28Z"
    }
   }
  },
@@ -374,7 +374,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-27T07:20:04Z"
+    "at": "2026-12-28T08:15:11Z"
    }
   }
  },
@@ -438,7 +438,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-27T07:20:16Z"
+    "at": "2026-12-28T08:15:27Z"
    }
   }
  },
@@ -502,7 +502,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-27T07:20:02Z"
+    "at": "2026-12-28T08:15:14Z"
    }
   }
  },
@@ -566,7 +566,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-27T07:20:30Z"
+    "at": "2026-12-28T08:15:42Z"
    }
   }
  },
@@ -630,7 +630,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-27T07:19:07Z"
+    "at": "2026-12-28T08:14:08Z"
    }
   }
  },
@@ -684,7 +684,7 @@
    },
    "2026-2027": {
     "games": 306,
-    "finished": 134,
+    "finished": 135,
     "expected": 306,
     "expected_sure": true,
     "teams": 18,
@@ -694,7 +694,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-27T07:20:21Z"
+    "at": "2026-12-28T08:15:27Z"
    }
   }
  },
@@ -736,18 +736,15 @@
     "asked": "no (complete before)"
    },
    "2026": {
-    "games": 538,
-    "finished": 538,
+    "at": "2026-12-27T07:19:46Z",
+    "complete": true,
+    "current": false,
     "expected": null,
     "expected_sure": false,
+    "finished": 538,
+    "games": 538,
     "teams": 30,
-    "how": {
-     "season": 538,
-     "rounds": 0
-    },
-    "current": false,
-    "complete": true,
-    "at": "2026-12-27T07:19:46Z"
+    "asked": "no (complete before)"
    },
    "2027-2028": {
     "games": 210,
@@ -761,7 +758,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-27T07:19:48Z"
+    "at": "2026-12-28T08:14:55Z"
    }
   }
  },
@@ -825,7 +822,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-27T07:19:01Z"
+    "at": "2026-12-28T08:14:09Z"
    }
   }
  },
@@ -879,7 +876,7 @@
    },
    "2026-2027": {
     "games": 240,
-    "finished": 84,
+    "finished": 88,
     "expected": 240,
     "expected_sure": false,
     "teams": 16,
@@ -889,7 +886,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-27T07:19:45Z"
+    "at": "2026-12-28T08:14:58Z"
    }
   }
  },
@@ -953,7 +950,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-27T07:19:31Z"
+    "at": "2026-12-28T08:14:40Z"
    }
   }
  },
@@ -1017,7 +1014,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-27T07:19:02Z"
+    "at": "2026-12-28T08:14:08Z"
    }
   }
  },
@@ -1081,7 +1078,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-27T07:19:32Z"
+    "at": "2026-12-28T08:14:38Z"
    }
   }
  },
@@ -1135,7 +1132,7 @@
    },
    "2026-2027": {
     "games": 132,
-    "finished": 99,
+    "finished": 100,
     "expected": null,
     "expected_sure": false,
     "teams": 36,
@@ -1145,7 +1142,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-27T07:19:17Z"
+    "at": "2026-12-28T08:14:21Z"
    }
   }
  },
@@ -1199,7 +1196,7 @@
    },
    "2026-2027": {
     "games": 190,
-    "finished": 120,
+    "finished": 122,
     "expected": null,
     "expected_sure": false,
     "teams": 20,
@@ -1209,7 +1206,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-27T07:19:17Z"
+    "at": "2026-12-28T08:14:23Z"
    }
   }
  },
@@ -1263,7 +1260,7 @@
    },
    "2026-2027": {
     "games": 380,
-    "finished": 180,
+    "finished": 181,
     "expected": 380,
     "expected_sure": false,
     "teams": 20,
@@ -1273,7 +1270,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-27T07:19:37Z"
+    "at": "2026-12-28T08:14:42Z"
    }
   }
  },
@@ -1315,7 +1312,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-27T07:19:51Z"
+    "at": "2026-12-28T08:14:58Z"
    }
   }
  },
@@ -1346,7 +1343,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-27T07:19:22Z"
+    "at": "2026-12-28T08:14:26Z"
    }
   }
  },

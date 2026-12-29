@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-29T05:11:57Z",
- "events": 29442,
+ "updated": "2026-12-29T14:10:28Z",
+ "events": 29447,
  "new": 0,
- "updated_events": 2,
+ "updated_events": 5,
  "pruned": 0,
  "leagues": 32,
  "seasons": 111,
  "teams": 838,
- "pairs": 6223,
+ "pairs": 6226,
  "ahead": 0,
  "stopped": [
   "2548431"
  ],
- "bytes": 19784910,
- "seconds": 1.65,
+ "bytes": 19791936,
+ "seconds": 1.59,
  "problems": [],
  "last_live": "2026-12-29T02:35:13Z",
  "live_requests": 4,
@@ -32,8 +32,8 @@
   "4339": {
    "name": "Turkish Super Lig",
    "last_result": "2026-12-21T17:00:00Z",
-   "games_10d": 7,
-   "results_10d": 7,
+   "games_10d": 5,
+   "results_10d": 5,
    "without_result": 0
   },
   "4480": {
@@ -81,7 +81,7 @@
   "5056": {
    "name": "Iraqi Premier League",
    "last_result": "2026-12-26T16:30:00Z",
-   "games_10d": 15,
+   "games_10d": 10,
    "results_10d": 10,
    "without_result": 0
   },
@@ -109,22 +109,22 @@
   "4328": {
    "name": "English Premier League",
    "last_result": "2026-12-27T19:00:00Z",
-   "games_10d": 20,
-   "results_10d": 20,
+   "games_10d": 19,
+   "results_10d": 19,
    "without_result": 0
   },
   "4335": {
    "name": "Spanish La Liga",
    "last_result": "2026-12-21T20:00:00Z",
-   "games_10d": 10,
-   "results_10d": 10,
+   "games_10d": 9,
+   "results_10d": 9,
    "without_result": 0
   },
   "4332": {
    "name": "Italian Serie A",
    "last_result": "2026-12-20T19:45:00Z",
-   "games_10d": 8,
-   "results_10d": 8,
+   "games_10d": 7,
+   "results_10d": 7,
    "without_result": 0
   },
   "4331": {

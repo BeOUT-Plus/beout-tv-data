@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-28T21:57:21Z",
+ "updated": "2026-12-29T05:11:57Z",
  "events": 29442,
  "new": 0,
- "updated_events": 5,
+ "updated_events": 2,
  "pruned": 0,
  "leagues": 32,
  "seasons": 111,
  "teams": 838,
- "pairs": 6220,
+ "pairs": 6223,
  "ahead": 0,
  "stopped": [
   "2548431"
  ],
- "bytes": 19785100,
- "seconds": 1.72,
+ "bytes": 19784910,
+ "seconds": 1.65,
  "problems": [],
- "last_live": "2026-12-28T19:29:08Z",
+ "last_live": "2026-12-29T02:35:13Z",
  "live_requests": 4,
  "backfill": {
   "games": 12866,
@@ -52,9 +52,9 @@
   },
   "4829": {
    "name": "Egyptian Premier League",
-   "last_result": "2026-12-28T15:00:00Z",
-   "games_10d": 14,
-   "results_10d": 14,
+   "last_result": "2026-12-28T18:00:00Z",
+   "games_10d": 16,
+   "results_10d": 16,
    "without_result": 0
   },
   "5649": {
@@ -95,8 +95,8 @@
   "4346": {
    "name": "American Major League Soccer",
    "last_result": "2026-12-19T02:00:00Z",
-   "games_10d": 1,
-   "results_10d": 1,
+   "games_10d": 0,
+   "results_10d": 0,
    "without_result": 0
   },
   "5627": {
@@ -143,9 +143,9 @@
   },
   "4344": {
    "name": "Portuguese Primeira Liga",
-   "last_result": "2026-12-27T15:30:00Z",
-   "games_10d": 10,
-   "results_10d": 10,
+   "last_result": "2026-12-28T20:45:00Z",
+   "games_10d": 13,
+   "results_10d": 13,
    "without_result": 0
   },
   "4337": {

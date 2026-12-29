@@ -1,9 +1,7 @@
 {
  "v": 1,
- "updated": "2026-12-28T12:34:05Z",
- "late": [
-  "markets"
- ],
+ "updated": "2026-12-29T04:59:56Z",
+ "late": [],
  "datasets": {
   "calendar": {
    "updated": "2026-11-27T17:26:46Z",
@@ -28,13 +26,13 @@
    "late": false
   },
   "football/archive": {
-   "updated": "2026-12-28T12:21:42Z",
+   "updated": "2026-12-29T02:36:04Z",
    "v": 1,
-   "count": 7386,
-   "bytes": 19844640,
+   "count": 7389,
+   "bytes": 19842326,
    "writer": "football.yml",
-   "last_good_run": "2026-12-28T12:21:45Z",
-   "run": "https://github.com/tshi-dev/urtv-data/actions/runs/52293696880",
+   "last_good_run": "2026-12-29T02:36:09Z",
+   "run": "https://github.com/tshi-dev/urtv-data/actions/runs/52434184400",
    "late_after_h": 8,
    "late": false
   },
@@ -50,13 +48,13 @@
    "late": false
   },
   "football/leagues": {
-   "updated": "2026-12-28T10:32:07Z",
+   "updated": "2026-12-28T23:54:22Z",
    "v": 1,
    "count": 22,
-   "bytes": 69301,
+   "bytes": 77011,
    "writer": "football.yml",
-   "last_good_run": "2026-12-28T12:21:45Z",
-   "run": "https://github.com/tshi-dev/urtv-data/actions/runs/52293696880",
+   "last_good_run": "2026-12-29T02:36:09Z",
+   "run": "https://github.com/tshi-dev/urtv-data/actions/runs/52434184400",
    "late_after_h": 8,
    "late": false
   },
@@ -66,8 +64,8 @@
    "count": 7,
    "bytes": 314626,
    "writer": "games.yml",
-   "last_good_run": "2026-12-28T05:31:02Z",
-   "run": "https://github.com/tshi-dev/urtv-data/actions/runs/52232115611",
+   "last_good_run": "2026-12-28T13:08:48Z",
+   "run": "https://github.com/tshi-dev/urtv-data/actions/runs/52301555642",
    "late_after_h": 50,
    "late": false
   },
@@ -77,21 +75,21 @@
    "count": 1,
    "bytes": 316818,
    "writer": "games.yml",
-   "last_good_run": "2026-12-28T05:31:02Z",
-   "run": "https://github.com/tshi-dev/urtv-data/actions/runs/52232115611",
+   "last_good_run": "2026-12-28T13:08:48Z",
+   "run": "https://github.com/tshi-dev/urtv-data/actions/runs/52301555642",
    "late_after_h": 50,
    "late": false
   },
   "markets": {
-   "updated": "2026-12-28T08:56:26Z",
+   "updated": "2026-12-29T03:34:31Z",
    "v": 1,
    "count": 4,
-   "bytes": 186588,
+   "bytes": 193854,
    "writer": "markets.yml",
-   "last_good_run": "2026-12-28T08:56:30Z",
-   "run": "https://github.com/tshi-dev/urtv-data/actions/runs/52259973288",
+   "last_good_run": "2026-12-29T03:34:36Z",
+   "run": "https://github.com/tshi-dev/urtv-data/actions/runs/52441986993",
    "late_after_h": 2,
-   "late": true
+   "late": false
   },
   "notices": {
    "updated": "2026-11-16T07:28:36Z",
@@ -149,13 +147,13 @@
    "late": false
   },
   "stations": {
-   "updated": "2026-12-27T12:02:36Z",
+   "updated": "2026-12-28T14:33:26Z",
    "v": 1,
    "count": 6,
-   "bytes": 53731,
+   "bytes": 78172,
    "writer": "stations.yml",
-   "last_good_run": "2026-12-27T12:02:40Z",
-   "run": "https://github.com/tshi-dev/urtv-data/actions/runs/52103934735",
+   "last_good_run": "2026-12-28T14:33:30Z",
+   "run": "https://github.com/tshi-dev/urtv-data/actions/runs/52313715764",
    "late_after_h": 192,
    "late": false
   }

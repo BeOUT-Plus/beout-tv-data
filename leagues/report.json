@@ -1,5 +1,5 @@
 {
- "requests": 237,
+ "requests": 259,
  "leagues": {
   "Saudi-Arabian Pro League": {
    "id": "4668",
@@ -45,11 +45,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 15,
+    "games by id": 18,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 15
+   "events": 12
   },
   "English Premier League": {
    "id": "4328",
@@ -70,7 +70,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 15,
+    "games by id": 18,
     "games by name": 0,
     "last form": "id"
    },
@@ -182,8 +182,8 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-29",
-     "2026-12-29"
+     "2026-12-30",
+     "2026-12-30"
     ]
    },
    "past": {
@@ -199,7 +199,7 @@
     "games by name": 0,
     "last form": "id"
    },
-   "events": 10
+   "events": 8
   },
   "Dutch Eredivisie": {
    "id": "4337",
@@ -270,11 +270,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 12,
+    "games by id": 15,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 12
+   "events": 9
   },
   "UAE Pro League": {
    "id": "4678",
@@ -432,24 +432,24 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-30",
-     "2026-12-30"
+     "2026-12-31",
+     "2026-12-31"
     ]
    },
    "past": {
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-29",
-     "2026-12-29"
+     "2026-12-30",
+     "2026-12-30"
     ]
    },
    "eventsday": {
-    "games by id": 27,
+    "games by id": 30,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 25
+   "events": 28
   },
   "NFL": {
    "id": "4391",

@@ -1,21 +1,20 @@
 {
- "updated": "2026-12-29T23:43:55Z",
+ "updated": "2026-12-30T04:00:52Z",
  "events": 29447,
  "new": 0,
- "updated_events": 1,
+ "updated_events": 8,
  "pruned": 0,
  "leagues": 32,
  "seasons": 111,
  "teams": 838,
- "pairs": 6228,
+ "pairs": 6229,
  "ahead": 0,
  "stopped": [],
- "bytes": 19791955,
- "seconds": 1.22,
+ "bytes": 19792467,
+ "seconds": 2.39,
  "problems": [],
  "last_live": "2026-12-29T23:43:52Z",
  "live_requests": 1,
- "live_games": 1,
  "backfill": {
   "games": 12866,
   "names_not_found": 2
@@ -53,7 +52,7 @@
    "name": "Egyptian Premier League",
    "last_result": "2026-12-29T18:00:00Z",
    "games_10d": 20,
-   "results_10d": 19,
+   "results_10d": 20,
    "without_result": 0
   },
   "5649": {
@@ -107,9 +106,9 @@
   },
   "4328": {
    "name": "English Premier League",
-   "last_result": "2026-12-27T19:00:00Z",
-   "games_10d": 17,
-   "results_10d": 15,
+   "last_result": "2026-12-29T20:15:00Z",
+   "games_10d": 18,
+   "results_10d": 18,
    "without_result": 0
   },
   "4335": {
@@ -143,8 +142,8 @@
   "4344": {
    "name": "Portuguese Primeira Liga",
    "last_result": "2026-12-29T20:45:00Z",
-   "games_10d": 12,
-   "results_10d": 11,
+   "games_10d": 13,
+   "results_10d": 13,
    "without_result": 0
   },
   "4337": {

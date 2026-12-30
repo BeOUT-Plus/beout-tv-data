@@ -49,7 +49,7 @@
    },
    "2026-2027": {
     "games": 380,
-    "finished": 170,
+    "finished": 173,
     "expected": 380,
     "expected_sure": true,
     "teams": 20,
@@ -59,7 +59,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-29T08:24:08Z"
+    "at": "2026-12-30T07:58:46Z"
    }
   }
  },
@@ -310,7 +310,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-29T08:24:22Z"
+    "at": "2026-12-30T07:59:01Z"
    }
   }
  },
@@ -374,7 +374,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-29T08:24:13Z"
+    "at": "2026-12-30T07:58:56Z"
    }
   }
  },
@@ -438,7 +438,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-29T08:24:27Z"
+    "at": "2026-12-30T07:59:09Z"
    }
   }
  },
@@ -502,7 +502,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-29T08:24:14Z"
+    "at": "2026-12-30T07:58:51Z"
    }
   }
  },
@@ -566,7 +566,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-29T08:24:36Z"
+    "at": "2026-12-30T07:59:17Z"
    }
   }
  },
@@ -630,7 +630,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-29T08:23:08Z"
+    "at": "2026-12-30T07:57:44Z"
    }
   }
  },
@@ -684,7 +684,7 @@
    },
    "2026-2027": {
     "games": 306,
-    "finished": 138,
+    "finished": 140,
     "expected": 306,
     "expected_sure": true,
     "teams": 18,
@@ -694,7 +694,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-29T08:24:34Z"
+    "at": "2026-12-30T07:59:13Z"
    }
   }
  },
@@ -758,7 +758,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-29T08:23:56Z"
+    "at": "2026-12-30T07:58:35Z"
    }
   }
  },
@@ -822,7 +822,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-29T08:23:10Z"
+    "at": "2026-12-30T07:57:46Z"
    }
   }
  },
@@ -886,7 +886,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-29T08:23:56Z"
+    "at": "2026-12-30T07:58:28Z"
    }
   }
  },
@@ -950,7 +950,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-29T08:23:37Z"
+    "at": "2026-12-30T07:58:12Z"
    }
   }
  },
@@ -1014,7 +1014,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-29T08:23:09Z"
+    "at": "2026-12-30T07:57:43Z"
    }
   }
  },
@@ -1068,7 +1068,7 @@
    },
    "2026-2027": {
     "games": 119,
-    "finished": 78,
+    "finished": 81,
     "expected": 182,
     "expected_sure": false,
     "teams": 14,
@@ -1078,7 +1078,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-29T08:23:41Z"
+    "at": "2026-12-30T07:58:22Z"
    }
   }
  },
@@ -1142,7 +1142,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-29T08:23:22Z"
+    "at": "2026-12-30T07:57:58Z"
    }
   }
  },
@@ -1196,7 +1196,7 @@
    },
    "2026-2027": {
     "games": 190,
-    "finished": 126,
+    "finished": 130,
     "expected": null,
     "expected_sure": false,
     "teams": 20,
@@ -1206,7 +1206,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-29T08:23:26Z"
+    "at": "2026-12-30T07:58:02Z"
    }
   }
  },
@@ -1260,7 +1260,7 @@
    },
    "2026-2027": {
     "games": 380,
-    "finished": 181,
+    "finished": 182,
     "expected": 380,
     "expected_sure": false,
     "teams": 20,
@@ -1270,7 +1270,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-29T08:23:42Z"
+    "at": "2026-12-30T07:58:17Z"
    }
   }
  },
@@ -1301,18 +1301,18 @@
     "asked": "no (complete before)"
    },
    "2026-2027": {
-    "games": 171,
-    "finished": 145,
+    "games": 306,
+    "finished": 149,
     "expected": 306,
     "expected_sure": false,
     "teams": 18,
     "how": {
-     "season": 171,
+     "season": 306,
      "rounds": 0
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-29T08:23:59Z"
+    "at": "2026-12-30T07:58:39Z"
    }
   }
  },
@@ -1343,7 +1343,7 @@
     },
     "current": true,
     "complete": false,
-    "at": "2026-12-29T08:23:25Z"
+    "at": "2026-12-30T07:58:02Z"
    }
   }
  },

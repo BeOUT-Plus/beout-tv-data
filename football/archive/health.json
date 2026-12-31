@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-31T15:21:04Z",
- "events": 29591,
+ "updated": "2026-12-31T21:30:03Z",
+ "events": 29593,
  "new": 0,
- "updated_events": 5,
+ "updated_events": 1,
  "pruned": 0,
  "leagues": 32,
  "seasons": 111,
  "teams": 838,
- "pairs": 6238,
+ "pairs": 6239,
  "ahead": 0,
  "stopped": [
   "2578803"
  ],
- "bytes": 19839694,
- "seconds": 2.14,
+ "bytes": 19841477,
+ "seconds": 1.67,
  "problems": [],
- "last_live": "2026-12-31T15:20:49Z",
- "live_requests": 5,
- "live_games": 5,
+ "last_live": "2026-12-31T21:29:54Z",
+ "live_requests": 3,
+ "live_games": 3,
  "backfill": {
   "games": 12866,
   "names_not_found": 2
@@ -25,16 +25,16 @@
  "followed": {
   "4668": {
    "name": "Saudi Pro League",
-   "last_result": "2026-12-31T13:10:00Z",
-   "games_10d": 1,
-   "results_10d": 1,
+   "last_result": "2026-12-31T17:00:00Z",
+   "games_10d": 3,
+   "results_10d": 3,
    "without_result": 0
   },
   "4339": {
    "name": "Turkish Super Lig",
    "last_result": "2026-12-21T17:00:00Z",
-   "games_10d": 1,
-   "results_10d": 1,
+   "games_10d": 0,
+   "results_10d": 0,
    "without_result": 0
   },
   "4480": {
@@ -81,9 +81,9 @@
   },
   "5056": {
    "name": "Iraqi Premier League",
-   "last_result": "2026-12-31T11:15:00Z",
-   "games_10d": 17,
-   "results_10d": 15,
+   "last_result": "2026-12-31T16:00:00Z",
+   "games_10d": 19,
+   "results_10d": 18,
    "without_result": 0
   },
   "4520": {
@@ -103,22 +103,22 @@
   "5627": {
    "name": "Saudi First Division League",
    "last_result": "2026-12-31T12:40:00Z",
-   "games_10d": 14,
-   "results_10d": 14,
+   "games_10d": 15,
+   "results_10d": 15,
    "without_result": 0
   },
   "4328": {
    "name": "English Premier League",
    "last_result": "2026-12-30T20:15:00Z",
-   "games_10d": 21,
-   "results_10d": 21,
+   "games_10d": 20,
+   "results_10d": 20,
    "without_result": 0
   },
   "4335": {
    "name": "Spanish La Liga",
    "last_result": "2026-12-21T20:00:00Z",
-   "games_10d": 1,
-   "results_10d": 1,
+   "games_10d": 0,
+   "results_10d": 0,
    "without_result": 0
   },
   "4332": {
@@ -145,8 +145,8 @@
   "4344": {
    "name": "Portuguese Primeira Liga",
    "last_result": "2026-12-30T20:15:00Z",
-   "games_10d": 11,
-   "results_10d": 11,
+   "games_10d": 9,
+   "results_10d": 9,
    "without_result": 0
   },
   "4337": {

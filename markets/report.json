@@ -1,9 +1,9 @@
 {
- "asked": 59,
- "ok": 59,
+ "asked": 90,
+ "ok": 90,
  "failed": [],
  "notfound": [],
- "skipped": 31,
+ "skipped": 0,
  "stopped": "",
  "providers": [
   "yahoo"
@@ -12,5 +12,5 @@
  "daily_ok": 0,
  "daily_failed": 0,
  "fx_ok": 0,
- "requests": 63
+ "requests": 96
 }

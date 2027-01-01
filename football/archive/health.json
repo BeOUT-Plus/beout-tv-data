@@ -1,20 +1,21 @@
 {
- "updated": "2027-01-01T14:10:58Z",
+ "updated": "2027-01-01T23:47:03Z",
  "events": 29597,
  "new": 0,
- "updated_events": 1,
+ "updated_events": 0,
  "pruned": 0,
  "leagues": 32,
  "seasons": 111,
  "teams": 838,
- "pairs": 6242,
+ "pairs": 6243,
  "ahead": 0,
  "stopped": [],
- "bytes": 19844525,
- "seconds": 1.63,
+ "bytes": 19842162,
+ "seconds": 1.21,
  "problems": [],
- "last_live": "2027-01-01T02:05:14Z",
- "live_requests": 4,
+ "last_live": "2027-01-01T23:47:00Z",
+ "live_requests": 1,
+ "live_games": 1,
  "backfill": {
   "games": 12866,
   "names_not_found": 2
@@ -22,9 +23,9 @@
  "followed": {
   "4668": {
    "name": "Saudi Pro League",
-   "last_result": "2026-12-31T17:00:00Z",
-   "games_10d": 3,
-   "results_10d": 3,
+   "last_result": "2027-01-01T16:30:00Z",
+   "games_10d": 6,
+   "results_10d": 6,
    "without_result": 0
   },
   "4339": {
@@ -51,8 +52,8 @@
   "4829": {
    "name": "Egyptian Premier League",
    "last_result": "2026-12-29T18:00:00Z",
-   "games_10d": 20,
-   "results_10d": 20,
+   "games_10d": 16,
+   "results_10d": 16,
    "without_result": 0
   },
   "5649": {
@@ -78,9 +79,9 @@
   },
   "5056": {
    "name": "Iraqi Premier League",
-   "last_result": "2026-12-31T16:00:00Z",
-   "games_10d": 19,
-   "results_10d": 19,
+   "last_result": "2027-01-01T13:30:00Z",
+   "games_10d": 30,
+   "results_10d": 20,
    "without_result": 0
   },
   "4520": {
@@ -100,8 +101,8 @@
   "5627": {
    "name": "Saudi First Division League",
    "last_result": "2026-12-31T12:40:00Z",
-   "games_10d": 13,
-   "results_10d": 13,
+   "games_10d": 12,
+   "results_10d": 12,
    "without_result": 0
   },
   "4328": {
@@ -142,8 +143,8 @@
   "4344": {
    "name": "Portuguese Primeira Liga",
    "last_result": "2026-12-30T20:15:00Z",
-   "games_10d": 9,
-   "results_10d": 9,
+   "games_10d": 7,
+   "results_10d": 7,
    "without_result": 0
   },
   "4337": {

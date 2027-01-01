@@ -1,5 +1,5 @@
 {
- "requests": 262,
+ "requests": 238,
  "leagues": {
   "Saudi-Arabian Pro League": {
    "id": "4668",
@@ -7,16 +7,16 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2027-01-01",
-     "2027-01-01"
+     "2027-01-02",
+     "2027-01-02"
     ]
    },
    "past": {
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-31",
-     "2026-12-31"
+     "2027-01-01",
+     "2027-01-01"
     ]
    },
    "eventsday": {
@@ -24,7 +24,7 @@
     "games by name": 0,
     "last form": "id"
    },
-   "events": 12
+   "events": 15
   },
   "Saudi First Division League": {
    "id": "5627",
@@ -45,7 +45,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 12,
+    "games by id": 10,
     "games by name": 0,
     "last form": "id"
    },
@@ -57,24 +57,24 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2027-01-01",
-     "2027-01-01"
+     "2027-01-02",
+     "2027-01-02"
     ]
    },
    "past": {
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-30",
-     "2026-12-30"
+     "2027-01-01",
+     "2027-01-01"
     ]
    },
    "eventsday": {
-    "games by id": 16,
+    "games by id": 13,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 17
+   "events": 14
   },
   "Spanish La Liga": {
    "id": "4335",
@@ -95,11 +95,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 0,
+    "games by id": 8,
     "games by name": 0,
-    "last form": "name"
+    "last form": "id"
    },
-   "events": 1
+   "events": 9
   },
   "Italian Serie A": {
    "id": "4332",
@@ -120,11 +120,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 0,
+    "games by id": 14,
     "games by name": 0,
-    "last form": "name"
+    "last form": "id"
    },
-   "events": 1
+   "events": 14
   },
   "German Bundesliga": {
    "id": "4331",
@@ -145,11 +145,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 1,
+    "games by id": 0,
     "games by name": 0,
-    "last form": "id"
+    "last form": "name"
    },
-   "events": 0
+   "events": 1
   },
   "French Ligue 1": {
    "id": "4334",
@@ -170,11 +170,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 0,
+    "games by id": 6,
     "games by name": 0,
-    "last form": "name"
+    "last form": "id"
    },
-   "events": 1
+   "events": 7
   },
   "Portuguese Primeira Liga": {
    "id": "4344",
@@ -195,11 +195,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 5,
+    "games by id": 4,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 5
+   "events": 4
   },
   "Dutch Eredivisie": {
    "id": "4337",
@@ -220,11 +220,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 1,
+    "games by id": 0,
     "games by name": 0,
-    "last form": "id"
+    "last form": "name"
    },
-   "events": 0
+   "events": 1
   },
   "Turkish Super Lig": {
    "id": "4339",
@@ -295,7 +295,7 @@
     ]
    },
    "eventsday": {
-    "games by id": 9,
+    "games by id": 6,
     "games by name": 0,
     "last form": "id"
    },
@@ -332,24 +332,24 @@
     "count": 1,
     "capped": false,
     "range": [
-     "2027-01-01",
-     "2027-01-01"
+     "2027-02-05",
+     "2027-02-05"
     ]
    },
    "past": {
     "count": 1,
     "capped": false,
     "range": [
-     "2026-12-31",
-     "2026-12-31"
+     "2027-01-01",
+     "2027-01-01"
     ]
    },
    "eventsday": {
-    "games by id": 9,
+    "games by id": 6,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 6
+   "events": 7
   },
   "AFC Champions League Elite": {
    "id": "4719",
@@ -445,11 +445,11 @@
     ]
    },
    "eventsday": {
-    "games by id": 30,
+    "games by id": 27,
     "games by name": 0,
     "last form": "id"
    },
-   "events": 28
+   "events": 25
   },
   "NFL": {
    "id": "4391",

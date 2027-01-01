@@ -1,19 +1,17 @@
 {
- "updated": "2027-01-01T04:15:21Z",
- "events": 29593,
+ "updated": "2027-01-01T14:10:58Z",
+ "events": 29597,
  "new": 0,
- "updated_events": 2,
+ "updated_events": 1,
  "pruned": 0,
  "leagues": 32,
  "seasons": 111,
  "teams": 838,
- "pairs": 6240,
+ "pairs": 6242,
  "ahead": 0,
- "stopped": [
-  "2578803"
- ],
- "bytes": 19839143,
- "seconds": 1.23,
+ "stopped": [],
+ "bytes": 19844525,
+ "seconds": 1.63,
  "problems": [],
  "last_live": "2027-01-01T02:05:14Z",
  "live_requests": 4,
@@ -82,7 +80,7 @@
    "name": "Iraqi Premier League",
    "last_result": "2026-12-31T16:00:00Z",
    "games_10d": 19,
-   "results_10d": 18,
+   "results_10d": 19,
    "without_result": 0
   },
   "4520": {
@@ -102,8 +100,8 @@
   "5627": {
    "name": "Saudi First Division League",
    "last_result": "2026-12-31T12:40:00Z",
-   "games_10d": 15,
-   "results_10d": 15,
+   "games_10d": 13,
+   "results_10d": 13,
    "without_result": 0
   },
   "4328": {

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T13:22:40Z",
+ "checked": "2027-01-01T13:54:46Z",
  "rows": [
   {
    "name": "0 Quran Radio, Saudi Arabia",
@@ -20,7 +20,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 53.1,
+    "wall_s": 51.5,
     "err": ""
    },
    "ok": true
@@ -36,7 +36,7 @@
     },
     {
      "status": 200,
-     "url": "http://n0d.radiojar.com/8s5u5tpdtwzuv?rj-ttl=5&rj-tok=AAABosxB3bAA_9rp7KxOf91Mfg",
+     "url": "http://n0d.radiojar.com/8s5u5tpdtwzuv?rj-ttl=5&rj-tok=AAABotGFtdgAWpKs57mSRAtWCA",
      "err": ""
     }
    ],
@@ -73,7 +73,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.9,
+    "wall_s": 44.6,
     "err": ""
    },
    "ok": true
@@ -97,7 +97,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.9,
+    "wall_s": 44.7,
     "err": ""
    },
    "ok": true
@@ -121,7 +121,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 45.0,
+    "wall_s": 44.8,
     "err": ""
    },
    "ok": true
@@ -145,7 +145,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 45.0,
+    "wall_s": 44.8,
     "err": ""
    },
    "ok": true
@@ -169,7 +169,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.7,
+    "wall_s": 44.9,
     "err": ""
    },
    "ok": true
@@ -193,7 +193,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 45.1,
+    "wall_s": 44.8,
     "err": ""
    },
    "ok": true
@@ -217,7 +217,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 45.1,
+    "wall_s": 44.5,
     "err": ""
    },
    "ok": true
@@ -241,7 +241,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.8,
+    "wall_s": 45.0,
     "err": ""
    },
    "ok": true
@@ -265,7 +265,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.6,
+    "wall_s": 44.8,
     "err": ""
    },
    "ok": true
@@ -289,7 +289,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 44.9,
+    "wall_s": 44.7,
     "err": ""
    },
    "ok": true
@@ -313,7 +313,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 53.8,
+    "wall_s": 53.5,
     "err": ""
    },
    "ok": true
@@ -329,7 +329,7 @@
     },
     {
      "status": 200,
-     "url": "http://n07.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABosxMYqIAOn8ePpTPAXeXmg",
+     "url": "http://n06.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABotGQLDsA5v4Ox9FwXiZEHw",
      "err": ""
     }
    ],
@@ -342,7 +342,7 @@
    },
    "play": {
     "ok": true,
-    "wall_s": 54.9,
+    "wall_s": 55.3,
     "err": ""
    },
    "ok": true
@@ -390,7 +390,7 @@
    },
    "play": {
     "ok": false,
-    "wall_s": 0.2,
+    "wall_s": 0.3,
     "err": ""
    },
    "ok": false
@@ -414,7 +414,7 @@
    },
    "play": {
     "ok": false,
-    "wall_s": 1.5,
+    "wall_s": 1.0,
     "err": ""
    },
    "ok": false

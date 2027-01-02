@@ -1,21 +1,20 @@
 {
- "updated": "2027-01-01T23:47:03Z",
+ "updated": "2027-01-02T03:56:21Z",
  "events": 29597,
  "new": 0,
- "updated_events": 0,
+ "updated_events": 2,
  "pruned": 0,
  "leagues": 32,
  "seasons": 111,
  "teams": 838,
- "pairs": 6243,
+ "pairs": 6244,
  "ahead": 0,
  "stopped": [],
- "bytes": 19842162,
- "seconds": 1.21,
+ "bytes": 19840766,
+ "seconds": 1.65,
  "problems": [],
  "last_live": "2027-01-01T23:47:00Z",
  "live_requests": 1,
- "live_games": 1,
  "backfill": {
   "games": 12866,
   "names_not_found": 2
@@ -107,9 +106,9 @@
   },
   "4328": {
    "name": "English Premier League",
-   "last_result": "2026-12-30T20:15:00Z",
-   "games_10d": 20,
-   "results_10d": 20,
+   "last_result": "2027-01-01T20:00:00Z",
+   "games_10d": 21,
+   "results_10d": 21,
    "without_result": 0
   },
   "4335": {

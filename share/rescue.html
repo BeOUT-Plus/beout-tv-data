@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BeOUT+ TV · إنقاذ</title>
+<style>
+  :root { --bg: #f6f4ef; --card: #fff; --ink: #1c1b19; --muted: #6b665d; --line: #e4dfd5; --accent: #0f6b4f; --on: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #151513; --card: #1f1e1b; --ink: #f1eee7; --muted: #a9a398; --line: #34322d; --accent: #3fae86; --on: #0c1712; } }
+  * { box-sizing: border-box; } body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.75 system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif; }
+  main { max-width: 36rem; margin: 0 auto; padding: 24px 16px 48px; } h1 { font-size: 1.4rem; margin: 0 0 .25rem; } h2 { font-size: 1.12rem; margin: 1.8rem 0 .4rem; color: var(--accent); }
+  p { margin: .3rem 0 .8rem; } .sub { color: var(--muted); } ol, ul { padding-inline-start: 1.4rem; margin: .3rem 0 .8rem; } li { margin: .35rem 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+  pre { direction: ltr; text-align: left; white-space: pre-wrap; word-break: break-word; font: 13px/1.5 ui-monospace, Menlo, Consolas, monospace; margin: .5rem 0; }
+  button { border: 0; border-radius: 12px; background: var(--accent); color: var(--on); font: 600 1rem/1 inherit; font-family: inherit; padding: 13px 20px; cursor: pointer; }
+  [hidden] { display: none !important; } nav { text-align: end; } nav a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<div id="ar">
+<nav><a href="#en" lang="en">English</a></nav>
+<h1>إنقاذ <bdi>BeOUT+ TV</bdi></h1>
+<p class="sub">لو احتجت ترجّع التلفزيون مثل ما كان. ابدأ بالطريقة الأولى، وما تحتاج الثانية إلا إذا ما نفعت.</p>
+<h2>قبل كل شي: التطبيق يصلح نفسه</h2>
+<p>لو وقفت شاشتنا نفتحها لك من جديد خلال ثواني. ولو وقفت مرة ثانية نفتح لك شاشة التلفزيون الأصلية.</p>
+<p>الريموت ما يشتغل على شاشتنا؟ افصل كهرباء التلفزيون وشغّله ٤ مرات ورا بعض، وكل مرة انتظر لين تطلع الشاشة. في المرة الرابعة تفتح الشاشة الأصلية وحدها، وإعداداتك ما تتغير.</p>
+<h2>١. من التلفزيون وحده (الريموت فقط)</h2>
+<ol><li><b>الإعدادات ← التطبيقات ← التطبيقات الافتراضية ← الشاشة الرئيسية</b>، واختر الشاشة الأصلية (Google TV أو Android TV Home). بعض التلفزيونات ما فيها هذا الخيار: كمّل للخطوة ٢.</li>
+<li>لو الشاشة الأصلية متوقفة: <b>الإعدادات ← التطبيقات ← عرض كل التطبيقات ← إظهار تطبيقات النظام</b>، افتح <b>Google TV Home</b> أو <b>Android TV Home</b> واضغط <b>تفعيل</b>. وبنفس الطريقة <b>وسيط الإعداد</b> لو كان متوقفاً.</li>
+<li>اضغط زر الرئيسية في الريموت.</li></ol>
+<h2>٢. تطبيق إنقاذ <bdi>BeOUT+ TV</bdi></h2>
+<ol><li>ثبّت <b>إنقاذ <bdi>BeOUT+ TV</bdi></b> من نفس المكان اللي ثبّتت منه التطبيق. لو ما عندك الرابط أو الكود، <a href="https://t.me/malek_shqerat">راسلنا على تيليجرام</a>.</li>
+<li>افتحه واضغط <b>رجّع التلفزيون كما كان</b>. لو سألك التلفزيون عن السماح بتصحيح USB، اختر <b>السماح دائماً</b>.</li></ol>
+<p class="sub">يشغّل كل ما أوقفه إعدادنا، ويرجّع زر الرئيسية للشاشة الأصلية. ما يحذف شيئاً. يحتاج تصحيح USB مفعّلاً: الإعدادات ← تفضيلات الجهاز ← حول ← اضغط Build سبع مرات ← خيارات المطوّر ← تصحيح USB.</p>
+<h2>٣. من جوال أندرويد</h2>
+<ol><li>ثبّت على جوالك تطبيق ADB مجاني من متجر Play، مثل <b>Bugjaeger</b> أو <b>Remote ADB Shell</b>.</li>
+<li>الجوال والتلفزيون على نفس الواي فاي، وتصحيح USB شغّال في التلفزيون (والتصحيح عبر الشبكة إن وُجد). اعرف عنوان التلفزيون من الإعدادات ← الشبكة.</li>
+<li>اتصل بعنوان التلفزيون (المنفذ 5555)، ووافق على رسالة التلفزيون، ثم الصق هذا السطر كما هو:</li></ol>
+<div class="card"><pre id="line">pm enable com.google.android.apps.tv.launcherx; pm enable com.google.android.tvlauncher; pm enable com.google.android.tungsten.setupwraith; cmd role add-role-holder --user 0 android.app.role.HOME com.google.android.apps.tv.launcherx; cmd role add-role-holder --user 0 android.app.role.HOME com.google.android.tvlauncher; input keyevent KEYCODE_HOME</pre><button data-copy="line" data-done="انتسخ">انسخ السطر</button></div>
+<p class="sub">لو طلع خطأ في جزء من السطر فهذا طبيعي، والباقي يكمل.</p>
+<h2>ما نفع شي؟</h2>
+<p><a href="https://t.me/malek_shqerat">راسلنا على تيليجرام</a> واكتب نوع التلفزيون وش صار.</p>
+</div>
+<div id="en" lang="en" dir="ltr" hidden>
+<nav><a href="#ar" lang="ar">العربية</a></nav>
+<h1><bdi>BeOUT+ TV</bdi> Rescue</h1>
+<p class="sub">If you ever need the TV back as it was. Start with the first way; you need the next one only if it did not help.</p>
+<h2>First: the app repairs itself</h2>
+<p>If our home stops, we open it again within seconds. If it stops a second time, we open the TV's own home for you.</p>
+<p>The remote does nothing on our home? Unplug the TV and plug it in again, four times in a row, and wait each time until the picture is there. The fourth time the TV's own home opens by itself. No setting changes.</p>
+<h2>1. On the TV alone (only the remote)</h2>
+<ol><li><b>Settings → Apps → Default apps → Home app</b>, and choose the TV's own home (Google TV or Android TV Home). Some TVs do not have this choice: go on to step 2.</li>
+<li>If the TV's own home is off: <b>Settings → Apps → See all apps → Show system apps</b>, open <b>Google TV Home</b> or <b>Android TV Home</b> and press <b>Enable</b>. Do the same for the <b>setup wizard</b> if it is off.</li>
+<li>Press Home on the remote.</li></ol>
+<h2>2. The <bdi>BeOUT+ TV</bdi> Rescue app</h2>
+<ol><li>Install <b><bdi>BeOUT+ TV</bdi> Rescue</b> from the same place you installed the app from. No link or code at hand? <a href="https://t.me/malek_shqerat">Write to us on Telegram</a>.</li>
+<li>Open it and press <b>رجّع التلفزيون كما كان</b> (put the TV back as it was). If the TV asks about USB debugging, choose <b>Always allow</b>.</li></ol>
+<p class="sub">It turns on everything our setup turned off and gives Home back to the TV's own home. It deletes nothing. USB debugging must be on: Settings → Device Preferences → About → press Build seven times → Developer options → USB debugging.</p>
+<h2>3. From an Android phone</h2>
+<ol><li>Install a free ADB app from the Play Store, such as <b>Bugjaeger</b> or <b>Remote ADB Shell</b>.</li>
+<li>The phone and the TV are on the same Wi-Fi, and USB debugging is on (network debugging too, if the TV has it). The TV's address is in Settings → Network.</li>
+<li>Connect to the TV's address (port 5555), accept the TV's question, then paste this line as it is:</li></ol>
+<div class="card"><pre id="line-en">pm enable com.google.android.apps.tv.launcherx; pm enable com.google.android.tvlauncher; pm enable com.google.android.tungsten.setupwraith; cmd role add-role-holder --user 0 android.app.role.HOME com.google.android.apps.tv.launcherx; cmd role add-role-holder --user 0 android.app.role.HOME com.google.android.tvlauncher; input keyevent KEYCODE_HOME</pre><button data-copy="line-en" data-done="Copied">Copy the line</button></div>
+<p class="sub">An error from a part of the line is normal; the rest goes on.</p>
+<h2>Nothing helped?</h2>
+<p><a href="https://t.me/malek_shqerat">Write to us on Telegram</a> with the TV's model and what happened.</p>
+</div>
+</main>
+<script>
+  function lang() { var en = location.hash === '#en'; document.getElementById('en').hidden = !en; document.getElementById('ar').hidden = en;
+    document.documentElement.lang = en ? 'en' : 'ar'; document.documentElement.dir = en ? 'ltr' : 'rtl'; window.scrollTo(0, 0); }
+  window.addEventListener('hashchange', lang); lang();
+  document.querySelectorAll('button[data-copy]').forEach(function (b) { b.addEventListener('click', function () {
+    var box = document.getElementById(b.dataset.copy), done = function () { b.textContent = b.dataset.done; };
+    var pick = function () { var r = document.createRange(); r.selectNodeContents(box); var s = getSelection(); s.removeAllRanges(); s.addRange(r); if (document.execCommand('copy')) done(); };
+    if (navigator.clipboard) navigator.clipboard.writeText(box.textContent.trim()).then(done, pick); else pick(); }); });
+</script>
+</body>
+</html>
